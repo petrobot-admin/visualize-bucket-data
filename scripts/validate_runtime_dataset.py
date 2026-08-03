@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import sys
+import tarfile
 from pathlib import Path
 
 
@@ -11,6 +12,7 @@ arguments = [argument for argument in sys.argv[1:] if argument != "--runtime"]
 ROOT = Path(arguments[0]).resolve() if arguments else Path(__file__).resolve().parents[1]
 MAX_FILE_BYTES = 50 * 1024 * 1024
 IGNORED_ROOTS = {".git", ".ci-artifacts", ".ci-deps", ".release"}
+CI_FIXTURE = Path("ci/showcase-v9-fixture.tar.gz")
 
 
 def main() -> int:
@@ -54,6 +56,22 @@ def main() -> int:
         ]
         if forbidden:
             raise SystemExit(f"Runtime-forbidden source remains: {forbidden[0]}")
+    fixture = ROOT / CI_FIXTURE
+    if not fixture.is_file():
+        raise SystemExit(f"Missing Gitea CI fixture: {CI_FIXTURE}")
+    with tarfile.open(fixture, "r:gz") as archive:
+        fixture_files = [member for member in archive.getmembers() if member.isfile()]
+        unsafe = [
+            member.name
+            for member in fixture_files
+            if Path(member.name).is_absolute() or ".." in Path(member.name).parts
+        ]
+        if unsafe:
+            raise SystemExit(f"Unsafe Gitea CI fixture member: {unsafe[0]}")
+        if len(fixture_files) != 318:
+            raise SystemExit(
+                f"Expected 318 Gitea CI fixture files, found {len(fixture_files)}"
+            )
     print(f"Validated dataset 9: {len(assets)} assets, {len(layers)} layers")
     return 0
 

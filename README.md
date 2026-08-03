@@ -19,3 +19,7 @@ Validate a checkout with:
 python3 scripts/validate_runtime_dataset.py --runtime
 ```
 
+CI consumers download the commit-pinned `ci/showcase-v9-fixture.tar.gz`
+artifact instead of negotiating a 570 MiB partial-clone pack with Gitea. The
+archive contains only the 14 MiB of manifests, derived EVA outputs, profile
+pictures, and compatibility fixtures used by the Dockerized quality suites.
