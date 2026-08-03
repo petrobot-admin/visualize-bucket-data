@@ -1,0 +1,11 @@
+.DS_Store
+**/.DS_Store
+.ci-artifacts/
+.ci-deps/
+.release/
+
+# Runtime data is generated from these sources; originals remain in the v8 archive.
+assets/*/3d_source/
+assets/**/*.csv
+showcase/**/readings.csv
+**/*.ipynb

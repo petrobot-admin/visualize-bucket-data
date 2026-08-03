@@ -1,0 +1,95 @@
+name: Dataset quality and signed artifact
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  quality:
+    runs-on: deploy-host
+    timeout-minutes: 30
+    steps:
+      - name: Checkout dataset
+        shell: bash
+        env:
+          PETROBOT_GITEA_TOKEN: ${{ gitea.token }}
+          PETROBOT_REPOSITORY: ${{ gitea.repository }}
+          PETROBOT_REF: ${{ gitea.sha }}
+        run: |
+          git init --quiet "$GITHUB_WORKSPACE"
+          git -C "$GITHUB_WORKSPACE" remote add origin "$GITHUB_SERVER_URL/$PETROBOT_REPOSITORY.git"
+          git -C "$GITHUB_WORKSPACE" -c "http.extraHeader=Authorization: token $PETROBOT_GITEA_TOKEN" \
+            fetch --quiet --depth=1 origin "$PETROBOT_REF"
+          git -C "$GITHUB_WORKSPACE" checkout --quiet --detach FETCH_HEAD
+      - name: Checkout immutable release tooling
+        shell: bash
+        env:
+          PETROBOT_GITEA_TOKEN: ${{ secrets.CI_GITEA_READ_TOKEN }}
+          PETROBOT_REF: 7b977bec4e2bc67e5eaf656e745ac9404cd60810
+        run: |
+          destination="$GITHUB_WORKSPACE/.ci-deps/visualize-bk"
+          git init --quiet "$destination"
+          git -C "$destination" remote add origin "$GITHUB_SERVER_URL/visualize/visualize-bk.git"
+          git -C "$destination" -c "http.extraHeader=Authorization: token $PETROBOT_GITEA_TOKEN" \
+            fetch --quiet --depth=1 origin "$PETROBOT_REF"
+          git -C "$destination" checkout --quiet --detach FETCH_HEAD
+      - name: Validate source and packaged dataset
+        shell: bash
+        run: bash .ci-deps/visualize-bk/.gitea/actions/quality/quality.sh dataset
+
+  publish:
+    if: gitea.event_name == 'push' && gitea.ref == 'refs/heads/main'
+    needs: quality
+    runs-on: deploy-host
+    timeout-minutes: 45
+    env:
+      COSIGN_PRIVATE_KEY: ${{ secrets.COSIGN_PRIVATE_KEY }}
+      COSIGN_PASSWORD: ${{ secrets.COSIGN_PASSWORD }}
+    steps:
+      - name: Checkout dataset
+        shell: bash
+        env:
+          PETROBOT_GITEA_TOKEN: ${{ gitea.token }}
+          PETROBOT_REPOSITORY: ${{ gitea.repository }}
+          PETROBOT_REF: ${{ gitea.sha }}
+        run: |
+          git init --quiet "$GITHUB_WORKSPACE"
+          git -C "$GITHUB_WORKSPACE" remote add origin "$GITHUB_SERVER_URL/$PETROBOT_REPOSITORY.git"
+          git -C "$GITHUB_WORKSPACE" -c "http.extraHeader=Authorization: token $PETROBOT_GITEA_TOKEN" \
+            fetch --quiet --depth=1 origin "$PETROBOT_REF"
+          git -C "$GITHUB_WORKSPACE" checkout --quiet --detach FETCH_HEAD
+      - name: Checkout immutable release tooling
+        shell: bash
+        env:
+          PETROBOT_GITEA_TOKEN: ${{ secrets.CI_GITEA_READ_TOKEN }}
+          PETROBOT_REF: 7b977bec4e2bc67e5eaf656e745ac9404cd60810
+        run: |
+          destination="$GITHUB_WORKSPACE/.ci-deps/visualize-bk"
+          git init --quiet "$destination"
+          git -C "$destination" remote add origin "$GITHUB_SERVER_URL/visualize/visualize-bk.git"
+          git -C "$destination" -c "http.extraHeader=Authorization: token $PETROBOT_GITEA_TOKEN" \
+            fetch --quiet --depth=1 origin "$PETROBOT_REF"
+          git -C "$destination" checkout --quiet --detach FETCH_HEAD
+      - name: Authenticate GHCR publisher
+        shell: bash
+        env:
+          GHCR_USERNAME: ${{ vars.GH_DOCKER_REG_USERNAME }}
+          GHCR_TOKEN: ${{ secrets.GH_DOCKER_REG_TOKEN }}
+        run: printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GHCR_USERNAME" --password-stdin
+      - id: publish
+        name: Publish signed immutable dataset
+        shell: bash
+        env:
+          PETROBOT_PUBLISH_KIND: dataset
+          PETROBOT_IMAGE_OWNER: ${{ vars.GH_DOCKER_REG_USERNAME }}
+          PETROBOT_SOURCE_URL: http://10.0.0.220/visualize/visualize-bucket-data
+        run: bash .ci-deps/visualize-bk/.gitea/actions/publish/publish.sh
+      - name: Store bootstrap candidate
+        shell: bash
+        run: >-
+          bash .ci-deps/visualize-bk/deployment/bin/promote-components.sh
+          "${{ steps.publish.outputs.descriptor }}"
+      - name: Remove registry session
+        if: always()
+        run: docker logout ghcr.io || true

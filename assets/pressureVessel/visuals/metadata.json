@@ -1,0 +1,47 @@
+{
+  "20250821_224014_1.mp4": {
+    "dateTimeOriginal": "2026:01:10 09:42:00",
+    "dateTime": "2026:01:10 09:42:04",
+    "created At": "2026-01-10T09:42:00Z",
+    "created": "2026-01-10T09:42:00Z",
+    "size": "6.7 MB",
+    "device": "MagRover UT visual camera",
+    "location": "562-PV-02 internal shell"
+  },
+  "20250831_133802_1.mp4": {
+    "dateTimeOriginal": "2026:01:10 09:45:00",
+    "dateTime": "2026:01:10 09:45:04",
+    "created At": "2026-01-10T09:45:00Z",
+    "created": "2026-01-10T09:45:00Z",
+    "size": "24.3 MB",
+    "device": "MagRover UT visual camera",
+    "location": "562-PV-02 internal shell"
+  },
+  "image.jpg": {
+    "dateTimeOriginal": "2026:01:10 09:48:00",
+    "dateTime": "2026:01:10 09:48:04",
+    "created At": "2026-01-10T09:48:00Z",
+    "created": "2026-01-10T09:48:00Z",
+    "size": "2.1 MB",
+    "device": "MagRover UT visual camera",
+    "location": "562-PV-02 internal shell"
+  },
+  "img-1.jpg": {
+    "dateTimeOriginal": "2026:01:10 09:51:00",
+    "dateTime": "2026:01:10 09:51:04",
+    "created At": "2026-01-10T09:51:00Z",
+    "created": "2026-01-10T09:51:00Z",
+    "size": "67.6 KB",
+    "device": "MagRover UT visual camera",
+    "location": "562-PV-02 internal shell"
+  },
+  "img3.jpg": {
+    "dateTimeOriginal": "2026:01:10 09:54:00",
+    "dateTime": "2026:01:10 09:54:04",
+    "created At": "2026-01-10T09:54:00Z",
+    "created": "2026-01-10T09:54:00Z",
+    "size": "1.8 MB",
+    "device": "MagRover UT visual camera",
+    "location": "562-PV-02 internal shell"
+  }
+}

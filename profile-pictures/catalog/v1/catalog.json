@@ -1,0 +1,221 @@
+{
+  "version": "v1",
+  "illustrations": [
+    {
+      "id": "inspection-atlas",
+      "name": "Inspection Atlas",
+      "category": "Industrial inspection",
+      "style": "notionists",
+      "seed": "Atlas",
+      "objectKey": "profile-pictures/catalog/v1/inspection-atlas.webp",
+      "sha256": "5396d867313242723d9478f4edc6fc367e984e35ed3a3359bd066a755fc53414"
+    },
+    {
+      "id": "robot-orbit",
+      "name": "Robot Orbit",
+      "category": "Industrial inspection",
+      "style": "notionists",
+      "seed": "Orbit",
+      "objectKey": "profile-pictures/catalog/v1/robot-orbit.webp",
+      "sha256": "2c5e4658c5907a4dc903d66e89ed5944f30b0ccfbf767736d9b5038ffbe3a427"
+    },
+    {
+      "id": "refinery-scout",
+      "name": "Refinery Scout",
+      "category": "Industrial inspection",
+      "style": "notionists",
+      "seed": "Scout",
+      "objectKey": "profile-pictures/catalog/v1/refinery-scout.webp",
+      "sha256": "f88cbe37913f8f138260ea68b296f42e346904801c972179b3de7ca98d239f79"
+    },
+    {
+      "id": "pipeline-pilot",
+      "name": "Pipeline Pilot",
+      "category": "Industrial inspection",
+      "style": "notionists",
+      "seed": "Pipeline",
+      "objectKey": "profile-pictures/catalog/v1/pipeline-pilot.webp",
+      "sha256": "e07d1dd66fa26d1ce5455bf66be1548bc649f80f9452667c5928f18c5723b340"
+    },
+    {
+      "id": "tank-ranger",
+      "name": "Tank Ranger",
+      "category": "Industrial inspection",
+      "style": "notionists",
+      "seed": "Ranger",
+      "objectKey": "profile-pictures/catalog/v1/tank-ranger.webp",
+      "sha256": "adc66ff04785ee8b8457e660ba3afd3b66bb2ed9d763d4a697359672ec889442"
+    },
+    {
+      "id": "boiler-analyst",
+      "name": "Boiler Analyst",
+      "category": "Industrial inspection",
+      "style": "notionists",
+      "seed": "Analyst",
+      "objectKey": "profile-pictures/catalog/v1/boiler-analyst.webp",
+      "sha256": "491bf11b1ebc7696a9b2b827925520af1bcce1ab432487280e196fe3bd696f97"
+    },
+    {
+      "id": "field-engineer",
+      "name": "Field Engineer",
+      "category": "People",
+      "style": "notionists",
+      "seed": "Engineer",
+      "objectKey": "profile-pictures/catalog/v1/field-engineer.webp",
+      "sha256": "bd4fc0ec78aa1400a3a01750e7ec7af49966aba473f918c59f66fb4374184eb0"
+    },
+    {
+      "id": "site-lead",
+      "name": "Site Lead",
+      "category": "People",
+      "style": "notionists",
+      "seed": "SiteLead",
+      "objectKey": "profile-pictures/catalog/v1/site-lead.webp",
+      "sha256": "942f1c7c43117e8044dc64189476eed395f2b81fdb89b5aab9ff3f05c0062602"
+    },
+    {
+      "id": "data-specialist",
+      "name": "Data Specialist",
+      "category": "People",
+      "style": "notionists",
+      "seed": "Specialist",
+      "objectKey": "profile-pictures/catalog/v1/data-specialist.webp",
+      "sha256": "893fab3857c0cb189a4258446756f97a6d611ee4745119baf5f35c9039079ce6"
+    },
+    {
+      "id": "safety-officer",
+      "name": "Safety Officer",
+      "category": "People",
+      "style": "notionists",
+      "seed": "Safety",
+      "objectKey": "profile-pictures/catalog/v1/safety-officer.webp",
+      "sha256": "c12d787a705c76aa4dcad67089f253df991a60c62165a5816c00485968b7d3e6"
+    },
+    {
+      "id": "integrity-manager",
+      "name": "Integrity Manager",
+      "category": "People",
+      "style": "notionists",
+      "seed": "Integrity",
+      "objectKey": "profile-pictures/catalog/v1/integrity-manager.webp",
+      "sha256": "f6817fffade678e8a200c010d1d4f95f2cdb6fb6d99acdb4caebfdb9e4998c12"
+    },
+    {
+      "id": "maintenance-planner",
+      "name": "Maintenance Planner",
+      "category": "People",
+      "style": "notionists",
+      "seed": "Planner",
+      "objectKey": "profile-pictures/catalog/v1/maintenance-planner.webp",
+      "sha256": "1d42de1b90c3ba735238f2e324b45c876bcdbee8eea552753b564d30422faa32"
+    },
+    {
+      "id": "open-river",
+      "name": "Open River",
+      "category": "Nature",
+      "style": "open-peeps",
+      "seed": "River",
+      "objectKey": "profile-pictures/catalog/v1/open-river.webp",
+      "sha256": "4a415f5b740de394f60591ee2e77a5f58cf92d5c23fc94ae34d8dd4da1eb3d7a"
+    },
+    {
+      "id": "open-forest",
+      "name": "Open Forest",
+      "category": "Nature",
+      "style": "open-peeps",
+      "seed": "Forest",
+      "objectKey": "profile-pictures/catalog/v1/open-forest.webp",
+      "sha256": "09eff6d352a14c6841e8f1acc14bdc21e58382192049b10d70d610d13ad19ea8"
+    },
+    {
+      "id": "open-sunrise",
+      "name": "Open Sunrise",
+      "category": "Nature",
+      "style": "open-peeps",
+      "seed": "Sunrise",
+      "objectKey": "profile-pictures/catalog/v1/open-sunrise.webp",
+      "sha256": "69fef729ec56e6d33758b787213171d01d400ab69ac2bc43aebed5647a710d20"
+    },
+    {
+      "id": "open-horizon",
+      "name": "Open Horizon",
+      "category": "Nature",
+      "style": "open-peeps",
+      "seed": "Horizon",
+      "objectKey": "profile-pictures/catalog/v1/open-horizon.webp",
+      "sha256": "371a2a099834a74f235da7ca7821f80282c2f768547ed0101b85ffa0e0f2b32a"
+    },
+    {
+      "id": "open-falcon",
+      "name": "Open Falcon",
+      "category": "Animals",
+      "style": "open-peeps",
+      "seed": "Falcon",
+      "objectKey": "profile-pictures/catalog/v1/open-falcon.webp",
+      "sha256": "ca359192f29c39977c6d2d56aaa3d95c0ad559734bd80b6c409f3c0ab83d42b4"
+    },
+    {
+      "id": "open-tiger",
+      "name": "Open Tiger",
+      "category": "Animals",
+      "style": "open-peeps",
+      "seed": "Tiger",
+      "objectKey": "profile-pictures/catalog/v1/open-tiger.webp",
+      "sha256": "368ea775116a90976cf5042b35b41670f947f27a209a865e8ddf501f4637c9ed"
+    },
+    {
+      "id": "signal-rings",
+      "name": "Signal Rings",
+      "category": "Abstract",
+      "style": "shapes",
+      "seed": "Signal",
+      "objectKey": "profile-pictures/catalog/v1/signal-rings.webp",
+      "sha256": "f55e41ad91f82a60cc8e52dfe8339972a7bdbd6e13235ffb443e266b3c5d91bb"
+    },
+    {
+      "id": "thermal-grid",
+      "name": "Thermal Grid",
+      "category": "Abstract",
+      "style": "shapes",
+      "seed": "Thermal",
+      "objectKey": "profile-pictures/catalog/v1/thermal-grid.webp",
+      "sha256": "0b0dc0274118810fd8e1cd6eb98ff8a70c90a5401e8a7377f01b0be564b9466e"
+    },
+    {
+      "id": "blueprint",
+      "name": "Blueprint",
+      "category": "Abstract",
+      "style": "shapes",
+      "seed": "Blueprint",
+      "objectKey": "profile-pictures/catalog/v1/blueprint.webp",
+      "sha256": "5a9ea973c30edd96b4bd58b161447a70ac565a1f4ecc96ca602af9e73f96b675"
+    },
+    {
+      "id": "corrosion-map",
+      "name": "Corrosion Map",
+      "category": "Abstract",
+      "style": "shapes",
+      "seed": "Corrosion",
+      "objectKey": "profile-pictures/catalog/v1/corrosion-map.webp",
+      "sha256": "e6e1c1c102ac4d91278fab5de5511ba737b0a7438d4b12dd68efd5a7848b6c1e"
+    },
+    {
+      "id": "steel-spectrum",
+      "name": "Steel Spectrum",
+      "category": "Abstract",
+      "style": "shapes",
+      "seed": "Steel",
+      "objectKey": "profile-pictures/catalog/v1/steel-spectrum.webp",
+      "sha256": "333441c29eeca007bcb97e14e1eb8854bb13abc4a0eea3e0f8c0d5a99a654cc7"
+    },
+    {
+      "id": "inspection-path",
+      "name": "Inspection Path",
+      "category": "Abstract",
+      "style": "shapes",
+      "seed": "InspectionPath",
+      "objectKey": "profile-pictures/catalog/v1/inspection-path.webp",
+      "sha256": "864586395900a79019470395adc7f71682bdd1d5060588e6691290999316b260"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "assetId": 12,
+  "assetName": "DEMO-DIG-STK-030",
+  "dimensions": {
+    "baseDiameter": 3,
+    "topDiameter": 3,
+    "height": 30,
+    "segments": 6
+  },
+  "features": [
+    {
+      "id": "ladder-1",
+      "type": "ladder",
+      "variant": "caged",
+      "serviceRole": "ladder",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 0.5,
+        "height": 30.0
+      }
+    },
+    {
+      "id": "platform-1",
+      "type": "platform",
+      "variant": "standard",
+      "serviceRole": "platform",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 15.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 0.8
+      }
+    },
+    {
+      "id": "platform-2",
+      "type": "platform",
+      "variant": "standard",
+      "serviceRole": "platform",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 28.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 0.8
+      }
+    },
+    {
+      "id": "base-door",
+      "type": "access_door",
+      "variant": "standard",
+      "serviceRole": "access_door",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 180.0,
+        "elevationM": 0.7,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 0.7,
+        "height": 1.1
+      }
+    },
+    {
+      "id": "sample-port-a",
+      "type": "sample_port",
+      "variant": "standard",
+      "serviceRole": "sample_port",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 15.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.12,
+        "neckLength": 0.3
+      }
+    },
+    {
+      "id": "sample-port-b",
+      "type": "sample_port",
+      "variant": "standard",
+      "serviceRole": "sample_port",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 90.0,
+        "elevationM": 15.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.12,
+        "neckLength": 0.3
+      }
+    },
+    {
+      "id": "lightning-mast",
+      "type": "lightning_mast",
+      "variant": "standard",
+      "serviceRole": "lightning_mast",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 30.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "top"
+      },
+      "dimensions": {
+        "height": 2.0
+      }
+    },
+    {
+      "id": "base-ring",
+      "type": "base_ring",
+      "variant": "standard",
+      "serviceRole": "base_ring",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.08,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 0.4
+      }
+    }
+  ],
+  "design": {
+    "installationYear": 2015,
+    "requiredThicknessMm": 4.0,
+    "nominalThicknessMm": {
+      "shell": [
+        10,
+        9,
+        8,
+        7,
+        6
+      ]
+    }
+  },
+  "inspections": [
+    {
+      "inspectionId": 16,
+      "coveragePercent": 34.0,
+      "measuredCells": 153816,
+      "observedMinMm": 3.968,
+      "observedMaxMm": 9.548,
+      "conditionDistribution": {
+        "healthy": 118438,
+        "monitor": 27687,
+        "critical": 6805,
+        "superCritical": 886
+      },
+      "surfaces": [
+        {
+          "surfaceId": "shell",
+          "coveragePercent": 34.0,
+          "measuredCells": 153816,
+          "validCells": 452400,
+          "observedMinMm": 3.968,
+          "observedMaxMm": 9.548,
+          "nominalThicknessMm": 8.0
+        }
+      ]
+    }
+  ]
+}

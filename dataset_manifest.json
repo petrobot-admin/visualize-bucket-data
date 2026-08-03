@@ -1,0 +1,14 @@
+{
+  "version": 9,
+  "description": "Client-ready Visualize runtime dataset with physical-v3 models, sparse physical-v2 inspection layers, derived analysis, reports, and web-optimized media.",
+  "generator": "visualize-datapush-bk/backend/scripts/generate_showcase_twins.py",
+  "physical_twin": {
+    "root": "showcase",
+    "asset_count": 12,
+    "required_per_asset": [
+      "model/manifest.json",
+      "model/model.glb"
+    ]
+  },
+  "runtime_policy": "Only current physical-v3 models, sparse physical-v2 tiles, processed analysis JSON/plots, optimized media, drawings, reports, run renders, profile illustrations, and seed metadata are packaged. Raw EVA readings, original oversized media, and 3D processing sources are preserved only in the legacy archive."
+}

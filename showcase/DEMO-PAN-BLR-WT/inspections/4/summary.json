@@ -1,0 +1,87 @@
+{
+  "inspectionId": 4,
+  "coveragePercent": 30.4,
+  "measuredCells": 999999,
+  "observedMinMm": 4.163,
+  "observedMaxMm": 17.823,
+  "conditionDistribution": {
+    "healthy": 769999,
+    "monitor": 180000,
+    "critical": 44323,
+    "superCritical": 5677
+  },
+  "surfaces": [
+    {
+      "surfaceId": "tube-bank",
+      "coveragePercent": 30.4,
+      "measuredCells": 279371,
+      "validCells": 919632,
+      "observedMinMm": 4.163,
+      "observedMaxMm": 6.244,
+      "nominalThicknessMm": 6.3
+    },
+    {
+      "surfaceId": "front-wall",
+      "coveragePercent": 30.4,
+      "measuredCells": 163315,
+      "validCells": 537600,
+      "observedMinMm": 8.01,
+      "observedMaxMm": 10.886,
+      "nominalThicknessMm": 11.0
+    },
+    {
+      "surfaceId": "rear-wall",
+      "coveragePercent": 30.4,
+      "measuredCells": 163315,
+      "validCells": 537600,
+      "observedMinMm": 8.012,
+      "observedMaxMm": 10.89,
+      "nominalThicknessMm": 11.0
+    },
+    {
+      "surfaceId": "left-wall",
+      "coveragePercent": 30.4,
+      "measuredCells": 122486,
+      "validCells": 403200,
+      "observedMinMm": 8.013,
+      "observedMaxMm": 10.892,
+      "nominalThicknessMm": 11.0
+    },
+    {
+      "surfaceId": "right-wall",
+      "coveragePercent": 30.4,
+      "measuredCells": 122486,
+      "validCells": 403200,
+      "observedMinMm": 8.014,
+      "observedMaxMm": 10.892,
+      "nominalThicknessMm": 11.0
+    },
+    {
+      "surfaceId": "roof",
+      "coveragePercent": 30.4,
+      "measuredCells": 52494,
+      "validCells": 172800,
+      "observedMinMm": 8.027,
+      "observedMaxMm": 10.892,
+      "nominalThicknessMm": 11.0
+    },
+    {
+      "surfaceId": "floor",
+      "coveragePercent": 30.4,
+      "measuredCells": 52494,
+      "validCells": 172800,
+      "observedMinMm": 8.029,
+      "observedMaxMm": 10.892,
+      "nominalThicknessMm": 11.0
+    },
+    {
+      "surfaceId": "steam-drum",
+      "coveragePercent": 30.4,
+      "measuredCells": 44038,
+      "validCells": 144960,
+      "observedMinMm": 13.12,
+      "observedMaxMm": 17.823,
+      "nominalThicknessMm": 18.0
+    }
+  ]
+}

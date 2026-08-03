@@ -1,0 +1,292 @@
+{
+  "assetId": 11,
+  "assetName": "DEMO-DIG-PL-0150",
+  "dimensions": {
+    "diameter": 0.15,
+    "bendRadius": 0.3,
+    "centerline": [
+      [
+        -2,
+        0.5,
+        0
+      ],
+      [
+        0,
+        0.5,
+        0
+      ],
+      [
+        1.5,
+        1,
+        0
+      ],
+      [
+        3,
+        1,
+        1
+      ]
+    ]
+  },
+  "features": [
+    {
+      "id": "flange-in",
+      "type": "flange",
+      "variant": "standard",
+      "serviceRole": "flange",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.0,
+        "axialFraction": 0.08,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.24
+      }
+    },
+    {
+      "id": "flange-out",
+      "type": "flange",
+      "variant": "standard",
+      "serviceRole": "flange",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.0,
+        "axialFraction": 0.92,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.24
+      }
+    },
+    {
+      "id": "valve-1",
+      "type": "valve",
+      "variant": "standard",
+      "serviceRole": "valve",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.0,
+        "axialFraction": 0.6,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "size": 0.22
+      }
+    },
+    {
+      "id": "support-1",
+      "type": "support",
+      "variant": "standard",
+      "serviceRole": "support",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.0,
+        "axialFraction": 0.25,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "height": 0.5
+      }
+    },
+    {
+      "id": "support-2",
+      "type": "support",
+      "variant": "standard",
+      "serviceRole": "support",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.0,
+        "axialFraction": 0.72,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "height": 0.8
+      }
+    },
+    {
+      "id": "reducer",
+      "type": "reducer",
+      "variant": "standard",
+      "serviceRole": "reducer",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.0,
+        "axialFraction": 0.32,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.15,
+        "outletDiameter": 0.1
+      }
+    },
+    {
+      "id": "small-branch",
+      "type": "branch",
+      "variant": "standard",
+      "serviceRole": "branch",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.0,
+        "axialFraction": 0.46,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.05,
+        "neckLength": 0.25
+      }
+    },
+    {
+      "id": "high-vent",
+      "type": "vent",
+      "variant": "standard",
+      "serviceRole": "vent",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.0,
+        "axialFraction": 0.58,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.05
+      }
+    },
+    {
+      "id": "low-drain",
+      "type": "drain",
+      "variant": "standard",
+      "serviceRole": "drain",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.0,
+        "axialFraction": 0.76,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.05
+      }
+    },
+    {
+      "id": "shoe-1",
+      "type": "pipe_shoe",
+      "variant": "standard",
+      "serviceRole": "pipe_shoe",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.0,
+        "axialFraction": 0.25,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "height": 0.25,
+        "width": 0.25
+      }
+    },
+    {
+      "id": "shoe-2",
+      "type": "pipe_shoe",
+      "variant": "standard",
+      "serviceRole": "pipe_shoe",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.0,
+        "axialFraction": 0.72,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "height": 0.25,
+        "width": 0.25
+      }
+    }
+  ],
+  "design": {
+    "installationYear": 2020,
+    "requiredThicknessMm": 3.4,
+    "nominalThicknessMm": {
+      "pipeline": 6
+    }
+  },
+  "inspections": [
+    {
+      "inspectionId": 15,
+      "coveragePercent": 57.0,
+      "measuredCells": 2350,
+      "observedMinMm": 3.996,
+      "observedMaxMm": 5.93,
+      "conditionDistribution": {
+        "healthy": 1809,
+        "monitor": 423,
+        "critical": 103,
+        "superCritical": 15
+      },
+      "surfaces": [
+        {
+          "surfaceId": "spool-1",
+          "coveragePercent": 57.0,
+          "measuredCells": 736,
+          "validCells": 1292,
+          "observedMinMm": 5.202,
+          "observedMaxMm": 5.912,
+          "nominalThicknessMm": 6.0
+        },
+        {
+          "surfaceId": "spool-2",
+          "coveragePercent": 57.0,
+          "measuredCells": 433,
+          "validCells": 760,
+          "observedMinMm": 5.324,
+          "observedMaxMm": 5.907,
+          "nominalThicknessMm": 6.0
+        },
+        {
+          "surfaceId": "spool-3",
+          "coveragePercent": 57.0,
+          "measuredCells": 661,
+          "validCells": 1159,
+          "observedMinMm": 5.317,
+          "observedMaxMm": 5.93,
+          "nominalThicknessMm": 6.0
+        },
+        {
+          "surfaceId": "elbow-1",
+          "coveragePercent": 57.0,
+          "measuredCells": 260,
+          "validCells": 456,
+          "observedMinMm": 3.996,
+          "observedMaxMm": 4.944,
+          "nominalThicknessMm": 6.0
+        },
+        {
+          "surfaceId": "elbow-2",
+          "coveragePercent": 57.0,
+          "measuredCells": 260,
+          "validCells": 456,
+          "observedMinMm": 4.895,
+          "observedMaxMm": 5.238,
+          "nominalThicknessMm": 6.0
+        }
+      ]
+    }
+  ]
+}

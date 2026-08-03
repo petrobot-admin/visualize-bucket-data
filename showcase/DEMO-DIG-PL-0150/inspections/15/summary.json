@@ -1,0 +1,60 @@
+{
+  "inspectionId": 15,
+  "coveragePercent": 57.0,
+  "measuredCells": 2350,
+  "observedMinMm": 3.996,
+  "observedMaxMm": 5.93,
+  "conditionDistribution": {
+    "healthy": 1809,
+    "monitor": 423,
+    "critical": 103,
+    "superCritical": 15
+  },
+  "surfaces": [
+    {
+      "surfaceId": "spool-1",
+      "coveragePercent": 57.0,
+      "measuredCells": 736,
+      "validCells": 1292,
+      "observedMinMm": 5.202,
+      "observedMaxMm": 5.912,
+      "nominalThicknessMm": 6.0
+    },
+    {
+      "surfaceId": "spool-2",
+      "coveragePercent": 57.0,
+      "measuredCells": 433,
+      "validCells": 760,
+      "observedMinMm": 5.324,
+      "observedMaxMm": 5.907,
+      "nominalThicknessMm": 6.0
+    },
+    {
+      "surfaceId": "spool-3",
+      "coveragePercent": 57.0,
+      "measuredCells": 661,
+      "validCells": 1159,
+      "observedMinMm": 5.317,
+      "observedMaxMm": 5.93,
+      "nominalThicknessMm": 6.0
+    },
+    {
+      "surfaceId": "elbow-1",
+      "coveragePercent": 57.0,
+      "measuredCells": 260,
+      "validCells": 456,
+      "observedMinMm": 3.996,
+      "observedMaxMm": 4.944,
+      "nominalThicknessMm": 6.0
+    },
+    {
+      "surfaceId": "elbow-2",
+      "coveragePercent": 57.0,
+      "measuredCells": 260,
+      "validCells": 456,
+      "observedMinMm": 4.895,
+      "observedMaxMm": 5.238,
+      "nominalThicknessMm": 6.0
+    }
+  ]
+}

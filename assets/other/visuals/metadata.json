@@ -1,0 +1,29 @@
+{
+  "GOPR0343.JPG": {
+    "dateTimeOriginal": "2025:08:21 10:00:00",
+    "dateTime": "2025:08:21 10:00:04",
+    "created At": "2025-08-21T10:00:00Z",
+    "created": "2025-08-21T10:00:00Z",
+    "size": "2.5 MB",
+    "device": "Legacy sample camera",
+    "location": "Unseeded legacy sample"
+  },
+  "GOPR0344.JPG": {
+    "dateTimeOriginal": "2025:08:21 10:03:00",
+    "dateTime": "2025:08:21 10:03:04",
+    "created At": "2025-08-21T10:03:00Z",
+    "created": "2025-08-21T10:03:00Z",
+    "size": "2.9 MB",
+    "device": "Legacy sample camera",
+    "location": "Unseeded legacy sample"
+  },
+  "GOPR0346.MP4": {
+    "dateTimeOriginal": "2025:08:21 10:06:00",
+    "dateTime": "2025:08:21 10:06:04",
+    "created At": "2025-08-21T10:06:00Z",
+    "created": "2025-08-21T10:06:00Z",
+    "size": "7.0 MB",
+    "device": "Legacy sample camera",
+    "location": "Unseeded legacy sample"
+  }
+}

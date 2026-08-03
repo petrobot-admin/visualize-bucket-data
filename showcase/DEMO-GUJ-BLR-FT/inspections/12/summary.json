@@ -1,0 +1,33 @@
+{
+  "inspectionId": 12,
+  "coveragePercent": 39.0,
+  "measuredCells": 187138,
+  "observedMinMm": 3.171,
+  "observedMaxMm": 13.855,
+  "conditionDistribution": {
+    "healthy": 144096,
+    "monitor": 33685,
+    "critical": 8292,
+    "superCritical": 1065
+  },
+  "surfaces": [
+    {
+      "surfaceId": "tube-bank",
+      "coveragePercent": 39.0,
+      "measuredCells": 89014,
+      "validCells": 228240,
+      "observedMinMm": 3.171,
+      "observedMaxMm": 4.729,
+      "nominalThicknessMm": 4.8
+    },
+    {
+      "surfaceId": "boiler-shell",
+      "coveragePercent": 39.0,
+      "measuredCells": 98124,
+      "validCells": 251600,
+      "observedMinMm": 10.584,
+      "observedMaxMm": 13.855,
+      "nominalThicknessMm": 14.0
+    }
+  ]
+}

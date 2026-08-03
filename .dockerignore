@@ -1,0 +1,14 @@
+.git
+.git/**
+.ci-artifacts
+.ci-deps
+.release
+.DS_Store
+**/.DS_Store
+scripts
+scripts/**
+assets/*/3d_source
+assets/*/3d_source/**
+assets/**/*.csv
+showcase/**/readings.csv
+**/*.ipynb

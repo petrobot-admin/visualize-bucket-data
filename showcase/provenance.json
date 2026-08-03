@@ -1,0 +1,26 @@
+{
+  "identity": {
+    "name": "Indian Oil Corporation Limited",
+    "logoSource": "https://iocl.com/corporate-logo",
+    "usage": "Synthetic, non-affiliated sales demonstration; preserve official proportions"
+  },
+  "facilities": {
+    "Panipat Refinery & Petrochemical Complex": "https://iocl.com/pages/panipat-refinery",
+    "Paradip Refinery": "https://iocl.com/paradip-refinery",
+    "Gujarat Refinery": "https://iocl.com/gujarat-refinery",
+    "Digboi Refinery": "https://iocl.com/pages/digboi-refinery"
+  },
+  "addressSource": "https://iocl.com/our-locations",
+  "coordinatePolicy": "Approximate public-map facility centroids only. Coordinates do not represent an asset or confidential plant layout.",
+  "syntheticFields": [
+    "users",
+    "asset tags",
+    "asset dimensions",
+    "inspection events",
+    "readings",
+    "annotations",
+    "reports",
+    "media associations",
+    "condition labels"
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "assetId": 8,
+  "assetName": "DEMO-GUJ-PV-028",
+  "dimensions": {
+    "diameter": 5,
+    "length": 28,
+    "headDepth": 1.25,
+    "headType": "torispherical"
+  },
+  "features": [
+    {
+      "id": "skirt-1",
+      "type": "skirt",
+      "variant": "standard",
+      "serviceRole": "skirt",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "height": 3.0
+      }
+    },
+    {
+      "id": "platform-1",
+      "type": "platform",
+      "variant": "standard",
+      "serviceRole": "platform",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 20.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 1.1
+      }
+    },
+    {
+      "id": "platform-2",
+      "type": "platform",
+      "variant": "standard",
+      "serviceRole": "platform",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 27.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 1.1
+      }
+    },
+    {
+      "id": "ladder-1",
+      "type": "ladder",
+      "variant": "plain",
+      "serviceRole": "ladder",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 20.0,
+        "elevationM": 0.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 0.6,
+        "height": 28.0
+      }
+    },
+    {
+      "id": "manway-1",
+      "type": "manway",
+      "variant": "long_neck",
+      "serviceRole": "manway",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 200.0,
+        "elevationM": 4.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.75,
+        "neckLength": 1.0
+      }
+    },
+    {
+      "id": "top-nozzle",
+      "type": "nozzle",
+      "variant": "standard",
+      "serviceRole": "nozzle",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 45.0,
+        "elevationM": 27.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.4,
+        "neckLength": 0.45
+      }
+    },
+    {
+      "id": "side-nozzle",
+      "type": "nozzle",
+      "variant": "standard",
+      "serviceRole": "nozzle",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 280.0,
+        "elevationM": 15.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.35,
+        "neckLength": 0.45
+      }
+    },
+    {
+      "id": "manway-pad",
+      "type": "reinforcement_pad",
+      "variant": "standard",
+      "serviceRole": "reinforcement_pad",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 200.0,
+        "elevationM": 4.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 1.4
+      }
+    },
+    {
+      "id": "relief-valve",
+      "type": "relief_valve",
+      "variant": "standard",
+      "serviceRole": "relief_valve",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 30.0,
+        "elevationM": 28.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "top"
+      },
+      "dimensions": {
+        "size": 0.45
+      }
+    },
+    {
+      "id": "level-gauge",
+      "type": "gauge",
+      "variant": "standard",
+      "serviceRole": "gauge",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 80.0,
+        "elevationM": 15.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "size": 0.4
+      }
+    },
+    {
+      "id": "bottom-drain",
+      "type": "drain",
+      "variant": "standard",
+      "serviceRole": "drain",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 180.0,
+        "elevationM": 0.5,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.2
+      }
+    },
+    {
+      "id": "lifting-lug-a",
+      "type": "lifting_lug",
+      "variant": "standard",
+      "serviceRole": "lifting_lug",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 20.0,
+        "elevationM": 27.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "top"
+      },
+      "dimensions": {
+        "size": 0.55
+      }
+    },
+    {
+      "id": "lifting-lug-b",
+      "type": "lifting_lug",
+      "variant": "standard",
+      "serviceRole": "lifting_lug",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 200.0,
+        "elevationM": 27.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "top"
+      },
+      "dimensions": {
+        "size": 0.55
+      }
+    },
+    {
+      "id": "nameplate",
+      "type": "nameplate",
+      "variant": "standard",
+      "serviceRole": "nameplate",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 315.0,
+        "elevationM": 6.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 0.7,
+        "height": 0.4
+      }
+    }
+  ],
+  "design": {
+    "installationYear": 2009,
+    "requiredThicknessMm": 12.0,
+    "nominalThicknessMm": {
+      "shell": 22,
+      "heads": 24
+    }
+  },
+  "inspections": [
+    {
+      "inspectionId": 11,
+      "coveragePercent": 49.0,
+      "measuredCells": 99707,
+      "observedMinMm": 14.627,
+      "observedMaxMm": 23.674,
+      "conditionDistribution": {
+        "healthy": 76774,
+        "monitor": 17947,
+        "critical": 4409,
+        "superCritical": 577
+      },
+      "surfaces": [
+        {
+          "surfaceId": "shell",
+          "coveragePercent": 49.0,
+          "measuredCells": 86436,
+          "validCells": 176400,
+          "observedMinMm": 14.627,
+          "observedMaxMm": 21.755,
+          "nominalThicknessMm": 22.0
+        },
+        {
+          "surfaceId": "head_a",
+          "coveragePercent": 49.0,
+          "measuredCells": 6636,
+          "validCells": 13542,
+          "observedMinMm": 15.848,
+          "observedMaxMm": 23.657,
+          "nominalThicknessMm": 24.0
+        },
+        {
+          "surfaceId": "head_b",
+          "coveragePercent": 49.0,
+          "measuredCells": 6635,
+          "validCells": 13542,
+          "observedMinMm": 15.895,
+          "observedMaxMm": 23.674,
+          "nominalThicknessMm": 24.0
+        }
+      ]
+    }
+  ]
+}

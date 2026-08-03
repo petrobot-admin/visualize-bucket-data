@@ -1,0 +1,52 @@
+{
+    "eva": [
+        {
+            "zone_name": "A",
+            "type": "tank shell",
+            "nominal_thickness(mm)": 10.0,
+            "actual_area_covered(%)": "78.4",
+            "required_area_for_extrapolation(%)": "65.0",
+            "total_zone_area(mtr_sq)": 156.8,
+            "observed_min(mm)": 6.1,
+            "observed_max(mm)": 9.9,
+            "predicted_thickness_range(mm)": {
+                "lower_bound(mm)": 6.24,
+                "median(mm)": 6.42,
+                "upper_bound(mm)": 6.68
+            },
+            "confidence_score": "High",
+            "current_year": 2026,
+            "install_year": 2000,
+            "next_inspection_interval(year)": 2,
+            "block_size_used": "1.0 x 1.0",
+            "gev_parameters": {
+                "shape": 0.36162869011891635,
+                "location": -7.841048935177097,
+                "scale": 0.2429924910006482
+            }
+        }
+    ],
+    "rl": [
+        {
+            "type": "ltcr_calculation_A",
+            "ltcr_minimum(mm)": 6.1,
+            "ltcr_maximum(mm)": 9.9,
+            "observed_maximum_long_term_formula ": "= (Nom. Thk - Min. Thk)/time since Installation",
+            "observed_maximum_long_term_calc": "=((10.0 mm - 6.10 mm) / (2026 - 2000)",
+            "observed_maximum_long_term_value": "= 0.150"
+        },
+        {
+            "type": "ltcr -10% Accuracy_A",
+            "mrt_minimum(mm)": 5.49,
+            "maximum_long_term_cr_formula": "= (Nom. Thk - Min. Thk)/time since Installation",
+            "maximum_long_term_cr_calc": "=((10.0 mm - 5.49 mm) / (2026 - 2000)",
+            "maximum_long_term_cr_value": "= 0.1735"
+        },
+        {
+            "type": "mrt_Calculation_A",
+            "minimum_remaining_thickness(mrt)_formula ": "= (Minimum of RTbc or RTip) - Or (StPr + UPr)",
+            "minimum_remaining_thickness_calc ": "=((5.49 mm) - (2years)*0.1735 mm/years",
+            "minimum_remaining_thickness_value ": "= 5.143"
+        }
+    ]
+}

@@ -1,0 +1,262 @@
+{
+  "assetId": 6,
+  "assetName": "DEMO-PAR-STK-120",
+  "dimensions": {
+    "baseDiameter": 10,
+    "topDiameter": 5,
+    "height": 120,
+    "segments": 16
+  },
+  "features": [
+    {
+      "id": "ladder-lower",
+      "type": "ladder",
+      "variant": "caged",
+      "serviceRole": "ladder",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 0.6,
+        "height": 60.0
+      }
+    },
+    {
+      "id": "ladder-upper",
+      "type": "ladder",
+      "variant": "caged",
+      "serviceRole": "ladder",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 60.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 0.6,
+        "height": 60.0
+      }
+    },
+    {
+      "id": "platform-1",
+      "type": "platform",
+      "variant": "standard",
+      "serviceRole": "platform",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 40.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 1.1
+      }
+    },
+    {
+      "id": "platform-2",
+      "type": "platform",
+      "variant": "standard",
+      "serviceRole": "platform",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 80.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 1.1
+      }
+    },
+    {
+      "id": "platform-3",
+      "type": "platform",
+      "variant": "standard",
+      "serviceRole": "platform",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 115.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 1.1
+      }
+    },
+    {
+      "id": "base-door",
+      "type": "access_door",
+      "variant": "standard",
+      "serviceRole": "access_door",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 180.0,
+        "elevationM": 1.2,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 1.2,
+        "height": 1.8
+      }
+    },
+    {
+      "id": "sample-port-40-a",
+      "type": "sample_port",
+      "variant": "standard",
+      "serviceRole": "sample_port",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 40.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.18,
+        "neckLength": 0.45
+      }
+    },
+    {
+      "id": "sample-port-40-b",
+      "type": "sample_port",
+      "variant": "standard",
+      "serviceRole": "sample_port",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 90.0,
+        "elevationM": 40.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.18,
+        "neckLength": 0.45
+      }
+    },
+    {
+      "id": "sample-port-80-a",
+      "type": "sample_port",
+      "variant": "standard",
+      "serviceRole": "sample_port",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 80.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.18,
+        "neckLength": 0.45
+      }
+    },
+    {
+      "id": "sample-port-80-b",
+      "type": "sample_port",
+      "variant": "standard",
+      "serviceRole": "sample_port",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 90.0,
+        "elevationM": 80.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.18,
+        "neckLength": 0.45
+      }
+    },
+    {
+      "id": "lightning-mast",
+      "type": "lightning_mast",
+      "variant": "standard",
+      "serviceRole": "lightning_mast",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 120.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "top"
+      },
+      "dimensions": {
+        "height": 3.0
+      }
+    },
+    {
+      "id": "base-ring",
+      "type": "base_ring",
+      "variant": "standard",
+      "serviceRole": "base_ring",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.1,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 0.8
+      }
+    }
+  ],
+  "design": {
+    "installationYear": 2008,
+    "requiredThicknessMm": 5.0,
+    "nominalThicknessMm": {
+      "shell": [
+        16,
+        14,
+        12,
+        10,
+        8
+      ]
+    }
+  },
+  "inspections": [
+    {
+      "inspectionId": 8,
+      "coveragePercent": 31.0,
+      "measuredCells": 87865,
+      "observedMinMm": 5.314,
+      "observedMaxMm": 15.342,
+      "conditionDistribution": {
+        "healthy": 67656,
+        "monitor": 15815,
+        "critical": 3887,
+        "superCritical": 507
+      },
+      "surfaces": [
+        {
+          "surfaceId": "shell",
+          "coveragePercent": 31.0,
+          "measuredCells": 87865,
+          "validCells": 283436,
+          "observedMinMm": 5.314,
+          "observedMaxMm": 15.342,
+          "nominalThicknessMm": 12.0
+        }
+      ]
+    }
+  ]
+}

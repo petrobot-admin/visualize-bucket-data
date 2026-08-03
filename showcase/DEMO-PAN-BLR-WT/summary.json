@@ -1,0 +1,377 @@
+{
+  "assetId": 3,
+  "assetName": "DEMO-PAN-BLR-WT",
+  "dimensions": {
+    "width": 12,
+    "depth": 9,
+    "height": 28,
+    "tubeCount": 96,
+    "tubeSegments": 18,
+    "tubeDiameter": 0.08,
+    "drumDiameter": 2.4
+  },
+  "features": [
+    {
+      "id": "platform-1",
+      "type": "platform",
+      "variant": "standard",
+      "serviceRole": "platform",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 18.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 1.5
+      }
+    },
+    {
+      "id": "ladder-1",
+      "type": "ladder",
+      "variant": "plain",
+      "serviceRole": "ladder",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.0,
+        "axialFraction": 0.2,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 0.6,
+        "height": 18.0
+      }
+    },
+    {
+      "id": "steam-nozzle",
+      "type": "nozzle",
+      "variant": "standard",
+      "serviceRole": "nozzle",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 27.0,
+        "axialFraction": 0.7,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.5,
+        "neckLength": 0.45
+      }
+    },
+    {
+      "id": "feed-nozzle",
+      "type": "nozzle",
+      "variant": "standard",
+      "serviceRole": "nozzle",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 20.0,
+        "axialFraction": 0.25,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.35,
+        "neckLength": 0.45
+      }
+    },
+    {
+      "id": "drum-manway",
+      "type": "manway",
+      "variant": "long_neck",
+      "serviceRole": "manway",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 28.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "drum"
+      },
+      "dimensions": {
+        "diameter": 0.65,
+        "neckLength": 0.8
+      }
+    },
+    {
+      "id": "lower-handhole-a",
+      "type": "handhole",
+      "variant": "standard",
+      "serviceRole": "handhole",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 1.2,
+        "axialFraction": 0.25,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 0.4,
+        "height": 0.28
+      }
+    },
+    {
+      "id": "lower-handhole-b",
+      "type": "handhole",
+      "variant": "standard",
+      "serviceRole": "handhole",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 1.2,
+        "axialFraction": 0.75,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 0.4,
+        "height": 0.28
+      }
+    },
+    {
+      "id": "burner-a",
+      "type": "burner",
+      "variant": "standard",
+      "serviceRole": "burner",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 5.0,
+        "axialFraction": 0.35,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.7
+      }
+    },
+    {
+      "id": "burner-b",
+      "type": "burner",
+      "variant": "standard",
+      "serviceRole": "burner",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 5.0,
+        "axialFraction": 0.65,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.7
+      }
+    },
+    {
+      "id": "inspection-door",
+      "type": "inspection_port",
+      "variant": "standard",
+      "serviceRole": "inspection_port",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 3.0,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "width": 0.7,
+        "height": 0.9
+      }
+    },
+    {
+      "id": "sootblower-a",
+      "type": "sootblower",
+      "variant": "standard",
+      "serviceRole": "sootblower",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 15.0,
+        "axialFraction": 0.25,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.12,
+        "neckLength": 1.5
+      }
+    },
+    {
+      "id": "sootblower-b",
+      "type": "sootblower",
+      "variant": "standard",
+      "serviceRole": "sootblower",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 20.0,
+        "axialFraction": 0.75,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.12,
+        "neckLength": 1.5
+      }
+    },
+    {
+      "id": "safety-valve",
+      "type": "relief_valve",
+      "variant": "standard",
+      "serviceRole": "relief_valve",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 28.0,
+        "axialFraction": 0.75,
+        "radialOffsetM": 0.0,
+        "hostPart": "drum"
+      },
+      "dimensions": {
+        "size": 0.4
+      }
+    },
+    {
+      "id": "water-level-gauge",
+      "type": "gauge",
+      "variant": "standard",
+      "serviceRole": "gauge",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 25.0,
+        "axialFraction": 0.9,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "size": 0.35
+      }
+    },
+    {
+      "id": "blowdown",
+      "type": "drain",
+      "variant": "standard",
+      "serviceRole": "drain",
+      "enabled": true,
+      "placement": {
+        "azimuthDeg": 0.0,
+        "elevationM": 0.4,
+        "axialFraction": 0.5,
+        "radialOffsetM": 0.0,
+        "hostPart": "shell"
+      },
+      "dimensions": {
+        "diameter": 0.2
+      }
+    }
+  ],
+  "design": {
+    "installationYear": 2014,
+    "requiredThicknessMm": 3.8,
+    "nominalThicknessMm": {
+      "tubes": 6.3,
+      "walls": 11,
+      "drum": 18
+    }
+  },
+  "inspections": [
+    {
+      "inspectionId": 4,
+      "coveragePercent": 30.4,
+      "measuredCells": 999999,
+      "observedMinMm": 4.163,
+      "observedMaxMm": 17.823,
+      "conditionDistribution": {
+        "healthy": 769999,
+        "monitor": 180000,
+        "critical": 44323,
+        "superCritical": 5677
+      },
+      "surfaces": [
+        {
+          "surfaceId": "tube-bank",
+          "coveragePercent": 30.4,
+          "measuredCells": 279371,
+          "validCells": 919632,
+          "observedMinMm": 4.163,
+          "observedMaxMm": 6.244,
+          "nominalThicknessMm": 6.3
+        },
+        {
+          "surfaceId": "front-wall",
+          "coveragePercent": 30.4,
+          "measuredCells": 163315,
+          "validCells": 537600,
+          "observedMinMm": 8.01,
+          "observedMaxMm": 10.886,
+          "nominalThicknessMm": 11.0
+        },
+        {
+          "surfaceId": "rear-wall",
+          "coveragePercent": 30.4,
+          "measuredCells": 163315,
+          "validCells": 537600,
+          "observedMinMm": 8.012,
+          "observedMaxMm": 10.89,
+          "nominalThicknessMm": 11.0
+        },
+        {
+          "surfaceId": "left-wall",
+          "coveragePercent": 30.4,
+          "measuredCells": 122486,
+          "validCells": 403200,
+          "observedMinMm": 8.013,
+          "observedMaxMm": 10.892,
+          "nominalThicknessMm": 11.0
+        },
+        {
+          "surfaceId": "right-wall",
+          "coveragePercent": 30.4,
+          "measuredCells": 122486,
+          "validCells": 403200,
+          "observedMinMm": 8.014,
+          "observedMaxMm": 10.892,
+          "nominalThicknessMm": 11.0
+        },
+        {
+          "surfaceId": "roof",
+          "coveragePercent": 30.4,
+          "measuredCells": 52494,
+          "validCells": 172800,
+          "observedMinMm": 8.027,
+          "observedMaxMm": 10.892,
+          "nominalThicknessMm": 11.0
+        },
+        {
+          "surfaceId": "floor",
+          "coveragePercent": 30.4,
+          "measuredCells": 52494,
+          "validCells": 172800,
+          "observedMinMm": 8.029,
+          "observedMaxMm": 10.892,
+          "nominalThicknessMm": 11.0
+        },
+        {
+          "surfaceId": "steam-drum",
+          "coveragePercent": 30.4,
+          "measuredCells": 44038,
+          "validCells": 144960,
+          "observedMinMm": 13.12,
+          "observedMaxMm": 17.823,
+          "nominalThicknessMm": 18.0
+        }
+      ]
+    }
+  ]
+}

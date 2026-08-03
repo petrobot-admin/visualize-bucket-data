@@ -1,0 +1,24 @@
+{
+  "inspectionId": 8,
+  "coveragePercent": 31.0,
+  "measuredCells": 87865,
+  "observedMinMm": 5.314,
+  "observedMaxMm": 15.342,
+  "conditionDistribution": {
+    "healthy": 67656,
+    "monitor": 15815,
+    "critical": 3887,
+    "superCritical": 507
+  },
+  "surfaces": [
+    {
+      "surfaceId": "shell",
+      "coveragePercent": 31.0,
+      "measuredCells": 87865,
+      "validCells": 283436,
+      "observedMinMm": 5.314,
+      "observedMaxMm": 15.342,
+      "nominalThicknessMm": 12.0
+    }
+  ]
+}

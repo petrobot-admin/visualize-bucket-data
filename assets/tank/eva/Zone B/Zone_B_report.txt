@@ -1,0 +1,82 @@
+======================================================================
+                EXTREME VALUE ANALYSIS REPORT: Zone A                 
+======================================================================
+
+===================================================================
+      EXTREME VALUE ANALYSIS (EVA) FOR ASSET INTEGRITY
+===================================================================
+
+ANALYSIS DATE: August 13, 2025, 03:34 PM
+REPORT OBJECTIVE: To predict the minimum possible wall thickness of the
+                  entire asset by extrapolating from partial inspection data.
+----------------------------------------------------------------------
+
+### EXECUTIVE SUMMARY ###
+
+Inspection Coverage: N/A%
+  - Maximum Thickness Found: 8.50 mm
+  - Minimum Thickness Found: 7.20 mm
+
+Prediction for ENTIRE asset (100% coverage):
+  - Most Likely Minimum Thickness: 6.63 mm
+  - 95% Confidence Interval: (6.63 mm, 6.64 mm)
+
+NOTE: The model's prediction for the thinnest point on the entire asset
+      (6.97 mm) is THINNER than the minimum actually found in your
+      inspected data (7.20 mm). This is a normal and expected
+      outcome of Extreme Value Analysis. A smaller sample (e.g., partial coverage)
+      is statistically unlikely to have captured the absolute weakest point of
+      the entire asset (100% coverage).
+
+----------------------------------------------------------------------
+
+### RISK PROFILE ASSESSMENT ###
+
+Predicted Degradation Type: High (Pitting Suggested)
+
+The model's shape parameter 'c' is POSITIVE (c > 0). This is the signature of a
+"heavy-tailed" process, which is a significant finding. In the context of corrosion,
+this strongly suggests an aggressive, localized degradation mechanism like PITTING CORROSION.
+
+IMPLICATION: This process is not stable. It means that while most of the asset may be
+in good condition, there is a high statistical probability of "runaway" pits forming
+that are much deeper than average. The risk of unexpected failure is elevated.
+
+----------------------------------------------------------------------
+
+### GUIDE TO THE PLOTS ###
+
+The plots have been saved as PNG images in this folder.
+
+1. 'forecast_plot.png' (Return Level Forecast)
+   This is the most important plot. It shows the predicted 'weakest link' as
+   we consider larger and larger areas of the asset.
+
+   > Why is the Y-axis 'Material Loss' and not 'Thickness'?
+     To find the MINIMUM thickness, we use a mathematical trick: we multiply
+     all thickness values by -1 and then find the MAXIMUM of that result.
+     Therefore, a high value on this plot's Y-axis means high material loss,
+     which corresponds to a very THIN point on the asset.
+
+2. 'diagnostic_plots.png' (Model Validation)
+   This is our quality check on the statistical model.
+   For a reliable prediction, the blue dots on the 'Probability Plot' and
+   'Quantile Plot' (the top two) should follow the straight red line closely.
+   Deviations from the line suggest the model may not be a perfect fit for the data.
+
+----------------------------------------------------------------------
+
+### ANALYSIS CONFIGURATION ###
+
+Number of Raw Data Points:     3784
+Block Size Used:               (1.0, 1.0) x (1.0, 1.0)
+Number of Block Minima:        1590
+
+GEV Model Parameters:
+  - Shape (c):    0.1590
+  - Location:     -8.0799
+  - Scale:        0.1892
+
+----------------------------------------------------------------------
+
+DISCLAIMER: This forecast is statistical in nature. Use engineering judgment.

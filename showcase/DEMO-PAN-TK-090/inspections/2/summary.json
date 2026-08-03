@@ -1,0 +1,42 @@
+{
+  "inspectionId": 2,
+  "coveragePercent": 51.3,
+  "measuredCells": 999999,
+  "observedMinMm": 5.964,
+  "observedMaxMm": 21.211,
+  "conditionDistribution": {
+    "healthy": 758567,
+    "monitor": 191072,
+    "critical": 44741,
+    "superCritical": 5619
+  },
+  "surfaces": [
+    {
+      "surfaceId": "shell",
+      "coveragePercent": 51.3,
+      "measuredCells": 347876,
+      "validCells": 678720,
+      "observedMinMm": 8.688,
+      "observedMaxMm": 21.211,
+      "nominalThicknessMm": 18.0
+    },
+    {
+      "surfaceId": "bottom",
+      "coveragePercent": 51.3,
+      "measuredCells": 326062,
+      "validCells": 636160,
+      "observedMinMm": 7.457,
+      "observedMaxMm": 9.796,
+      "nominalThicknessMm": 10.0
+    },
+    {
+      "surfaceId": "roof",
+      "coveragePercent": 51.3,
+      "measuredCells": 326061,
+      "validCells": 636160,
+      "observedMinMm": 5.964,
+      "observedMaxMm": 7.837,
+      "nominalThicknessMm": 8.0
+    }
+  ]
+}

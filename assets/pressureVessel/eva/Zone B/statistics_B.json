@@ -1,0 +1,52 @@
+{
+    "eva": [
+        {
+            "zone_name": "B",
+            "type": "pressure vessel nozzle belt",
+            "nominal_thickness(mm)": 12.0,
+            "actual_area_covered(%)": "76.2",
+            "required_area_for_extrapolation(%)": "65.0",
+            "total_zone_area(mtr_sq)": 42.6,
+            "observed_min(mm)": 9.2,
+            "observed_max(mm)": 11.6,
+            "predicted_thickness_range(mm)": {
+                "lower_bound(mm)": 9.18,
+                "median(mm)": 9.28,
+                "upper_bound(mm)": 9.46
+            },
+            "confidence_score": "High",
+            "current_year": 2026,
+            "install_year": 2000,
+            "next_inspection_interval(year)": 5,
+            "block_size_used": "1.0 x 1.0",
+            "gev_parameters": {
+                "shape": 0.1856117781121407,
+                "location": -6.099578521012863,
+                "scale": 0.1468986306985194
+            }
+        }
+    ],
+    "rl": [
+        {
+            "type": "ltcr_calculation_B",
+            "ltcr_minimum(mm)": 9.2,
+            "ltcr_maximum(mm)": 11.6,
+            "observed_maximum_long_term_formula ": "= (Nom. Thk - Min. Thk)/time since Installation",
+            "observed_maximum_long_term_calc": "=((12.0 mm - 9.20 mm) / (2026 - 2000)",
+            "observed_maximum_long_term_value": "= 0.1077"
+        },
+        {
+            "type": "ltcr -10% Accuracy_B",
+            "mrt_minimum(mm)": 8.28,
+            "maximum_long_term_cr_formula": "= (Nom. Thk - Min. Thk)/time since Installation",
+            "maximum_long_term_cr_calc": "=((12.0 mm - 8.28 mm) / (2026 - 2000)",
+            "maximum_long_term_cr_value": "= 0.1431"
+        },
+        {
+            "type": "mrt_Calculation_B",
+            "minimum_remaining_thickness(mrt)_formula ": "= (Minimum of RTbc or RTip) - Or (StPr + UPr)",
+            "minimum_remaining_thickness_calc ": "=((8.28 mm) - (5years)*0.1431 mm/years",
+            "minimum_remaining_thickness_value ": "= 7.565"
+        }
+    ]
+}
