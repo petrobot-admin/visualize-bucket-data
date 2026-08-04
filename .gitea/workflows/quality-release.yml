@@ -10,6 +10,19 @@ jobs:
     runs-on: deploy-host
     timeout-minutes: 30
     steps:
+      - name: Reclaim managed runner before dataset checkout
+        shell: bash
+        env:
+          PETROBOT_GITEA_TOKEN: ${{ secrets.CI_GITEA_READ_TOKEN }}
+          PETROBOT_TOOLING_REF: f75a7586d41f8199de08e98709e627ff19ced6a0
+        run: |
+          cleanup="$(mktemp)"
+          trap 'rm -f "$cleanup"' EXIT
+          curl --fail --silent --show-error \
+            -H "Authorization: token $PETROBOT_GITEA_TOKEN" \
+            "$GITHUB_SERVER_URL/api/v1/repos/visualize/visualize-bk/raw/.gitea/actions/quality/reclaim-runner-cache.sh?ref=$PETROBOT_TOOLING_REF" \
+            >"$cleanup"
+          bash "$cleanup"
       - name: Checkout dataset
         shell: bash
         env:
@@ -26,7 +39,7 @@ jobs:
         shell: bash
         env:
           PETROBOT_GITEA_TOKEN: ${{ secrets.CI_GITEA_READ_TOKEN }}
-          PETROBOT_REF: 7b977bec4e2bc67e5eaf656e745ac9404cd60810
+          PETROBOT_REF: f75a7586d41f8199de08e98709e627ff19ced6a0
         run: |
           destination="$GITHUB_WORKSPACE/.ci-deps/visualize-bk"
           git init --quiet "$destination"
@@ -47,6 +60,19 @@ jobs:
       COSIGN_PRIVATE_KEY: ${{ secrets.COSIGN_PRIVATE_KEY }}
       COSIGN_PASSWORD: ${{ secrets.COSIGN_PASSWORD }}
     steps:
+      - name: Reclaim managed runner before dataset checkout
+        shell: bash
+        env:
+          PETROBOT_GITEA_TOKEN: ${{ secrets.CI_GITEA_READ_TOKEN }}
+          PETROBOT_TOOLING_REF: f75a7586d41f8199de08e98709e627ff19ced6a0
+        run: |
+          cleanup="$(mktemp)"
+          trap 'rm -f "$cleanup"' EXIT
+          curl --fail --silent --show-error \
+            -H "Authorization: token $PETROBOT_GITEA_TOKEN" \
+            "$GITHUB_SERVER_URL/api/v1/repos/visualize/visualize-bk/raw/.gitea/actions/quality/reclaim-runner-cache.sh?ref=$PETROBOT_TOOLING_REF" \
+            >"$cleanup"
+          bash "$cleanup"
       - name: Checkout dataset
         shell: bash
         env:
@@ -63,7 +89,7 @@ jobs:
         shell: bash
         env:
           PETROBOT_GITEA_TOKEN: ${{ secrets.CI_GITEA_READ_TOKEN }}
-          PETROBOT_REF: 7b977bec4e2bc67e5eaf656e745ac9404cd60810
+          PETROBOT_REF: f75a7586d41f8199de08e98709e627ff19ced6a0
         run: |
           destination="$GITHUB_WORKSPACE/.ci-deps/visualize-bk"
           git init --quiet "$destination"
@@ -85,8 +111,10 @@ jobs:
           PETROBOT_IMAGE_OWNER: ${{ vars.GH_DOCKER_REG_USERNAME }}
           PETROBOT_SOURCE_URL: http://10.0.0.220/visualize/visualize-bucket-data
         run: bash .ci-deps/visualize-bk/.gitea/actions/publish/publish.sh
-      - name: Store bootstrap candidate
+      - name: Promote dataset and refresh dev data
         shell: bash
+        env:
+          PETROBOT_CONFIRM_DEV_RESET: RESET_visualize-dev
         run: >-
           bash .ci-deps/visualize-bk/deployment/bin/promote-components.sh
           "${{ steps.publish.outputs.descriptor }}"
