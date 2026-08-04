@@ -116,6 +116,7 @@ jobs:
         env:
           PETROBOT_CONFIRM_DEV_RESET: RESET_visualize-dev
         run: >-
+          PETROBOT_DEPLOY_BUNDLE="$GITHUB_WORKSPACE/.ci-deps/visualize-bk/deployment"
           bash .ci-deps/visualize-bk/deployment/bin/promote-components.sh
           "${{ steps.publish.outputs.descriptor }}"
       - name: Remove registry session
