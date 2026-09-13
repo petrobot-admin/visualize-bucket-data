@@ -12,3 +12,5 @@ assets/*/3d_source/**
 assets/**/*.csv
 showcase/**/readings.csv
 **/*.ipynb
+
+.deployment

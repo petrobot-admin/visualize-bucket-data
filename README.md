@@ -1,5 +1,8 @@
 # Visualize runtime demo dataset
 
+Deployment for all components: [deployment.md](deployment.md). Tests run locally; Gitea builds and deploys.
+
+
 Dataset v9 contains the client-ready synthetic Visualize showcase: 12 assets,
 16 inspections, published physical-v3 models, sparse physical-v2 inspection
 layers, derived statistics, reports, drawings, and web-optimized media.

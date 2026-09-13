@@ -1,29 +1,18 @@
-name: Dataset quality and signed artifact
+name: Dataset quality and dev release
 
 on:
   pull_request:
   push:
     branches: [main]
+  workflow_dispatch:
 
 jobs:
   quality:
+    # Only checks the local validation record. Application tests run locally.
     runs-on: deploy-host
-    timeout-minutes: 30
+    timeout-minutes: 5
     steps:
-      - name: Reclaim managed runner before dataset checkout
-        shell: bash
-        env:
-          PETROBOT_GITEA_TOKEN: ${{ secrets.CI_GITEA_READ_TOKEN }}
-          PETROBOT_TOOLING_REF: f75a7586d41f8199de08e98709e627ff19ced6a0
-        run: |
-          cleanup="$(mktemp)"
-          trap 'rm -f "$cleanup"' EXIT
-          curl --fail --silent --show-error \
-            -H "Authorization: token $PETROBOT_GITEA_TOKEN" \
-            "$GITHUB_SERVER_URL/api/v1/repos/visualize/visualize-bk/raw/.gitea/actions/quality/reclaim-runner-cache.sh?ref=$PETROBOT_TOOLING_REF" \
-            >"$cleanup"
-          bash "$cleanup"
-      - name: Checkout dataset
+      - name: Checkout source
         shell: bash
         env:
           PETROBOT_GITEA_TOKEN: ${{ gitea.token }}
@@ -32,48 +21,39 @@ jobs:
         run: |
           git init --quiet "$GITHUB_WORKSPACE"
           git -C "$GITHUB_WORKSPACE" remote add origin "$GITHUB_SERVER_URL/$PETROBOT_REPOSITORY.git"
-          git -C "$GITHUB_WORKSPACE" -c "http.extraHeader=Authorization: token $PETROBOT_GITEA_TOKEN" \
-            fetch --quiet --depth=1 origin "$PETROBOT_REF"
+          git -C "$GITHUB_WORKSPACE" -c "http.extraHeader=Authorization: token $PETROBOT_GITEA_TOKEN" fetch --quiet --depth=1 origin "$PETROBOT_REF"
           git -C "$GITHUB_WORKSPACE" checkout --quiet --detach FETCH_HEAD
-      - name: Checkout immutable release tooling
+      - name: Verify source matches local validation
         shell: bash
         env:
-          PETROBOT_GITEA_TOKEN: ${{ secrets.CI_GITEA_READ_TOKEN }}
-          PETROBOT_REF: f75a7586d41f8199de08e98709e627ff19ced6a0
+          PETROBOT_REPOSITORY: ${{ gitea.repository }}
         run: |
-          destination="$GITHUB_WORKSPACE/.ci-deps/visualize-bk"
-          git init --quiet "$destination"
-          git -C "$destination" remote add origin "$GITHUB_SERVER_URL/visualize/visualize-bk.git"
-          git -C "$destination" -c "http.extraHeader=Authorization: token $PETROBOT_GITEA_TOKEN" \
-            fetch --quiet --depth=1 origin "$PETROBOT_REF"
-          git -C "$destination" checkout --quiet --detach FETCH_HEAD
-      - name: Validate source and packaged dataset
-        shell: bash
-        run: bash .ci-deps/visualize-bk/.gitea/actions/quality/quality.sh dataset
+          python3 - <<'PYTHON'
+          import hashlib, json, os, re, subprocess
+          from pathlib import Path
+          path = Path('.deployment/validation.json')
+          if not path.is_file():
+              raise SystemExit('Missing local validation. Run prepare-release.sh; commit .deployment/validation.json before pushing.')
+          v = json.loads(path.read_text())
+          if v.get('format') != 1 or v.get('repository') != os.environ['PETROBOT_REPOSITORY']:
+              raise SystemExit('Invalid validation record repository or format')
+          for key in ('sourceGitSha', 'toolingGitSha'):
+              if not re.fullmatch(r'[0-9a-f]{40}', v.get(key, '')):
+                  raise SystemExit('Invalid full Git SHA: ' + key)
+          entries = subprocess.check_output(['git', 'ls-tree', '-r', '-z', 'HEAD']).split(b'\0')
+          data = b'\0'.join(e for e in entries if e and e.split(b'\t', 1)[1] != b'.deployment/validation.json')
+          if hashlib.sha256(data).hexdigest() != v.get('sourceTree'):
+              raise SystemExit('Source changed after local checks. Re-run prepare-release.sh before pushing.')
+          print('Local validation recorded at', v['testedAt'], 'for source', v['sourceGitSha'])
+          PYTHON
 
   publish:
-    if: gitea.event_name == 'push' && gitea.ref == 'refs/heads/main'
+    if: (gitea.event_name == 'push' || gitea.event_name == 'workflow_dispatch') && gitea.ref == 'refs/heads/main'
     needs: quality
     runs-on: deploy-host
     timeout-minutes: 45
-    env:
-      COSIGN_PRIVATE_KEY: ${{ secrets.COSIGN_PRIVATE_KEY }}
-      COSIGN_PASSWORD: ${{ secrets.COSIGN_PASSWORD }}
     steps:
-      - name: Reclaim managed runner before dataset checkout
-        shell: bash
-        env:
-          PETROBOT_GITEA_TOKEN: ${{ secrets.CI_GITEA_READ_TOKEN }}
-          PETROBOT_TOOLING_REF: f75a7586d41f8199de08e98709e627ff19ced6a0
-        run: |
-          cleanup="$(mktemp)"
-          trap 'rm -f "$cleanup"' EXIT
-          curl --fail --silent --show-error \
-            -H "Authorization: token $PETROBOT_GITEA_TOKEN" \
-            "$GITHUB_SERVER_URL/api/v1/repos/visualize/visualize-bk/raw/.gitea/actions/quality/reclaim-runner-cache.sh?ref=$PETROBOT_TOOLING_REF" \
-            >"$cleanup"
-          bash "$cleanup"
-      - name: Checkout dataset
+      - name: Checkout source
         shell: bash
         env:
           PETROBOT_GITEA_TOKEN: ${{ gitea.token }}
@@ -82,43 +62,14 @@ jobs:
         run: |
           git init --quiet "$GITHUB_WORKSPACE"
           git -C "$GITHUB_WORKSPACE" remote add origin "$GITHUB_SERVER_URL/$PETROBOT_REPOSITORY.git"
-          git -C "$GITHUB_WORKSPACE" -c "http.extraHeader=Authorization: token $PETROBOT_GITEA_TOKEN" \
-            fetch --quiet --depth=1 origin "$PETROBOT_REF"
+          git -C "$GITHUB_WORKSPACE" -c "http.extraHeader=Authorization: token $PETROBOT_GITEA_TOKEN" fetch --quiet --depth=1 origin "$PETROBOT_REF"
           git -C "$GITHUB_WORKSPACE" checkout --quiet --detach FETCH_HEAD
-      - name: Checkout immutable release tooling
+      - name: Build once and deploy locally validated source
         shell: bash
         env:
           PETROBOT_GITEA_TOKEN: ${{ secrets.CI_GITEA_READ_TOKEN }}
-          PETROBOT_REF: f75a7586d41f8199de08e98709e627ff19ced6a0
-        run: |
-          destination="$GITHUB_WORKSPACE/.ci-deps/visualize-bk"
-          git init --quiet "$destination"
-          git -C "$destination" remote add origin "$GITHUB_SERVER_URL/visualize/visualize-bk.git"
-          git -C "$destination" -c "http.extraHeader=Authorization: token $PETROBOT_GITEA_TOKEN" \
-            fetch --quiet --depth=1 origin "$PETROBOT_REF"
-          git -C "$destination" checkout --quiet --detach FETCH_HEAD
-      - name: Authenticate GHCR publisher
-        shell: bash
-        env:
-          GHCR_USERNAME: ${{ vars.GH_DOCKER_REG_USERNAME }}
-          GHCR_TOKEN: ${{ secrets.GH_DOCKER_REG_TOKEN }}
-        run: printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GHCR_USERNAME" --password-stdin
-      - id: publish
-        name: Publish signed immutable dataset
-        shell: bash
-        env:
+          PETROBOT_REPOSITORY: ${{ gitea.repository }}
           PETROBOT_PUBLISH_KIND: dataset
           PETROBOT_IMAGE_OWNER: ${{ vars.GH_DOCKER_REG_USERNAME }}
-          PETROBOT_SOURCE_URL: http://10.0.0.220/visualize/visualize-bucket-data
-        run: bash .ci-deps/visualize-bk/.gitea/actions/publish/publish.sh
-      - name: Promote dataset and refresh dev data
-        shell: bash
-        env:
-          PETROBOT_CONFIRM_DEV_RESET: RESET_visualize-dev
-        run: >-
-          PETROBOT_DEPLOY_BUNDLE="$GITHUB_WORKSPACE/.ci-deps/visualize-bk/deployment"
-          bash .ci-deps/visualize-bk/deployment/bin/promote-components.sh
-          "${{ steps.publish.outputs.descriptor }}"
-      - name: Remove registry session
-        if: always()
-        run: docker logout ghcr.io || true
+          GHCR_TOKEN: ${{ secrets.GH_DOCKER_REG_TOKEN }}
+        run: bash .gitea/release.sh
