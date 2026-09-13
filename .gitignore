@@ -9,3 +9,9 @@ assets/*/3d_source/
 assets/**/*.csv
 showcase/**/readings.csv
 **/*.ipynb
+
+/.ci-artifacts/
+
+/.ci-deps/
+
+/.release/
