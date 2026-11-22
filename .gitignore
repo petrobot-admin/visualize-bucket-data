@@ -3,6 +3,7 @@
 .ci-artifacts/
 .ci-deps/
 .release/
+.v10-stage/
 
 # Runtime data is generated from these sources; originals remain in the v8 archive.
 assets/*/3d_source/

@@ -1,14 +1,24 @@
 {
-  "version": 9,
-  "description": "Client-ready Visualize runtime dataset with physical-v3 models, sparse physical-v2 inspection layers, derived analysis, reports, and web-optimized media.",
-  "generator": "visualize-datapush-bk/backend/scripts/generate_showcase_twins.py",
+  "version": 10,
+  "description": "Client-ready Visualize runtime dataset v10: Twin Studio v4 .vtwin exchange packages (model + JIT pyramid tiles + baked gap-fill + runLabels/runDetails + Studio zone statistics + Studio gallery), companion encrypted .viewer.vtwin customer packages, multi-manhole BJSONs, 3D screenshot comments, and preserved boiler/chimney physical-v3 reference models.",
+  "generator": "visualize-fr/packages/twin-engine/scripts/build-showcase-v10.ts",
   "physical_twin": {
     "root": "showcase",
-    "asset_count": 12,
-    "required_per_asset": [
+    "studio_asset_count": 8,
+    "studio_package_count": 12,
+    "viewer_package_count": 12,
+    "reference_root": "reference/boiler-chimney",
+    "reference_asset_count": 4,
+    "modelless_package_count": 2,
+    "required_per_studio_inspection": [
+      "packages/<ASSET>-insp<ID>.vtwin",
+      "viewer/<ASSET>-insp<ID>.viewer.vtwin",
+      "inspections/<ID>/report.pdf"
+    ],
+    "required_per_reference_asset": [
       "model/manifest.json",
       "model/model.glb"
     ]
   },
-  "runtime_policy": "Only current physical-v3 models, sparse physical-v2 tiles, processed analysis JSON/plots, optimized media, drawings, reports, run renders, profile illustrations, and seed metadata are packaged. Raw EVA readings, original oversized media, and 3D processing sources are preserved only in the legacy archive."
+  "runtime_policy": "All 8 Twin Studio assets (tanks, pressure vessels, pipelines) are stored strictly as .vtwin exchange packages and companion .viewer.vtwin customer packages (carrying v4 models, floor/piping fittings, orientation display flags, JIT pyramid thickness layers, baked gap-fill, runLabels/runDetails, Studio zone statistics, and Studio galleries). The 4 boiler and chimney demos are preserved under reference/boiler-chimney/ as physical-v3 reference models for future Studio templates (with model-less .vtwin packages for Studio stats/gallery on boilers). Every file stays under 50 MiB."
 }

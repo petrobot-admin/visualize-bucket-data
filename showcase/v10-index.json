@@ -1,0 +1,350 @@
+{
+  "version": 10,
+  "generatedAt": "2026-06-25T00:00:00.000Z",
+  "studioVersion": "0.38.1",
+  "twinVersion": "1.5.0",
+  "studioAssets": [
+    {
+      "orgId": 1,
+      "assetId": 1,
+      "assetName": "DEMO-PAN-TK-090",
+      "assetType": "storage_tank",
+      "assetSubtype": "external_floating_roof",
+      "showDirections": true,
+      "fittingsCount": 17,
+      "inspections": [
+        {
+          "inspectionId": 1,
+          "packagePath": "showcase/DEMO-PAN-TK-090/packages/DEMO-PAN-TK-090-insp1.vtwin",
+          "viewerPackagePath": "showcase/DEMO-PAN-TK-090/viewer/DEMO-PAN-TK-090-insp1.viewer.vtwin",
+          "packageBytes": 30607693,
+          "cellSizeMm": 100,
+          "acceptedReadingCount": 885283,
+          "measuredCellCount": 885283,
+          "runLabels": 28,
+          "runDetails": 28,
+          "gapTiles": 37,
+          "statisticsState": "current",
+          "statisticsZones": 6,
+          "galleryState": "current",
+          "galleryGroups": 3,
+          "galleryItems": 5,
+          "has3dComment": true
+        },
+        {
+          "inspectionId": 2,
+          "packagePath": "showcase/DEMO-PAN-TK-090/packages/DEMO-PAN-TK-090-insp2.vtwin",
+          "viewerPackagePath": "showcase/DEMO-PAN-TK-090/viewer/DEMO-PAN-TK-090-insp2.viewer.vtwin",
+          "packageBytes": 35999458,
+          "cellSizeMm": 100,
+          "acceptedReadingCount": 1117715,
+          "measuredCellCount": 1117715,
+          "runLabels": 30,
+          "runDetails": 30,
+          "gapTiles": 41,
+          "statisticsState": "current",
+          "statisticsZones": 6,
+          "galleryState": "current",
+          "galleryGroups": 3,
+          "galleryItems": 5,
+          "has3dComment": true
+        }
+      ]
+    },
+    {
+      "orgId": 1,
+      "assetId": 2,
+      "assetName": "DEMO-PAN-PV-014",
+      "assetType": "pressure_vessel",
+      "assetSubtype": "horizontal",
+      "showDirections": true,
+      "fittingsCount": 15,
+      "inspections": [
+        {
+          "inspectionId": 3,
+          "packagePath": "showcase/DEMO-PAN-PV-014/packages/DEMO-PAN-PV-014-insp3.vtwin",
+          "viewerPackagePath": "showcase/DEMO-PAN-PV-014/viewer/DEMO-PAN-PV-014-insp3.viewer.vtwin",
+          "packageBytes": 14599332,
+          "cellSizeMm": 25,
+          "acceptedReadingCount": 128634,
+          "measuredCellCount": 128634,
+          "runLabels": 14,
+          "runDetails": 14,
+          "gapTiles": 8,
+          "statisticsState": "current",
+          "statisticsZones": 3,
+          "galleryState": "current",
+          "galleryGroups": 2,
+          "galleryItems": 4,
+          "has3dComment": true
+        }
+      ]
+    },
+    {
+      "orgId": 2,
+      "assetId": 4,
+      "assetName": "DEMO-PAR-TK-055",
+      "assetType": "storage_tank",
+      "assetSubtype": "internal_floating_roof",
+      "showDirections": true,
+      "fittingsCount": 14,
+      "inspections": [
+        {
+          "inspectionId": 5,
+          "packagePath": "showcase/DEMO-PAR-TK-055/packages/DEMO-PAR-TK-055-insp5.vtwin",
+          "viewerPackagePath": "showcase/DEMO-PAR-TK-055/viewer/DEMO-PAR-TK-055-insp5.viewer.vtwin",
+          "packageBytes": 18825315,
+          "cellSizeMm": 100,
+          "acceptedReadingCount": 402493,
+          "measuredCellCount": 402493,
+          "runLabels": 32,
+          "runDetails": 32,
+          "gapTiles": 24,
+          "statisticsState": "current",
+          "statisticsZones": 7,
+          "galleryState": "current",
+          "galleryGroups": 3,
+          "galleryItems": 5,
+          "has3dComment": false
+        },
+        {
+          "inspectionId": 6,
+          "packagePath": "showcase/DEMO-PAR-TK-055/packages/DEMO-PAR-TK-055-insp6.vtwin",
+          "viewerPackagePath": "showcase/DEMO-PAR-TK-055/viewer/DEMO-PAR-TK-055-insp6.viewer.vtwin",
+          "packageBytes": 22754418,
+          "cellSizeMm": 100,
+          "acceptedReadingCount": 555184,
+          "measuredCellCount": 555184,
+          "runLabels": 32,
+          "runDetails": 32,
+          "gapTiles": 24,
+          "statisticsState": "current",
+          "statisticsZones": 7,
+          "galleryState": "current",
+          "galleryGroups": 3,
+          "galleryItems": 5,
+          "has3dComment": true
+        }
+      ]
+    },
+    {
+      "orgId": 2,
+      "assetId": 5,
+      "assetName": "DEMO-PAR-PL-1200",
+      "assetType": "pipeline",
+      "assetSubtype": "routed_spool",
+      "showDirections": true,
+      "fittingsCount": 13,
+      "inspections": [
+        {
+          "inspectionId": 7,
+          "packagePath": "showcase/DEMO-PAR-PL-1200/packages/DEMO-PAR-PL-1200-insp7.vtwin",
+          "viewerPackagePath": "showcase/DEMO-PAR-PL-1200/viewer/DEMO-PAR-PL-1200-insp7.viewer.vtwin",
+          "packageBytes": 13046806,
+          "cellSizeMm": 50,
+          "acceptedReadingCount": 14924,
+          "measuredCellCount": 14924,
+          "runLabels": 24,
+          "runDetails": 24,
+          "gapTiles": 4,
+          "statisticsState": "current",
+          "statisticsZones": 7,
+          "galleryState": "current",
+          "galleryGroups": 2,
+          "galleryItems": 3,
+          "has3dComment": true
+        }
+      ]
+    },
+    {
+      "orgId": 3,
+      "assetId": 7,
+      "assetName": "DEMO-GUJ-TK-024",
+      "assetType": "storage_tank",
+      "assetSubtype": "fixed_cone_roof",
+      "showDirections": true,
+      "fittingsCount": 14,
+      "inspections": [
+        {
+          "inspectionId": 9,
+          "packagePath": "showcase/DEMO-GUJ-TK-024/packages/DEMO-GUJ-TK-024-insp9.vtwin",
+          "viewerPackagePath": "showcase/DEMO-GUJ-TK-024/viewer/DEMO-GUJ-TK-024-insp9.viewer.vtwin",
+          "packageBytes": 16751874,
+          "cellSizeMm": 50,
+          "acceptedReadingCount": 323484,
+          "measuredCellCount": 323484,
+          "runLabels": 26,
+          "runDetails": 26,
+          "gapTiles": 14,
+          "statisticsState": "current",
+          "statisticsZones": 6,
+          "galleryState": "current",
+          "galleryGroups": 3,
+          "galleryItems": 5,
+          "has3dComment": true
+        },
+        {
+          "inspectionId": 10,
+          "packagePath": "showcase/DEMO-GUJ-TK-024/packages/DEMO-GUJ-TK-024-insp10.vtwin",
+          "viewerPackagePath": "showcase/DEMO-GUJ-TK-024/viewer/DEMO-GUJ-TK-024-insp10.viewer.vtwin",
+          "packageBytes": 19900556,
+          "cellSizeMm": 50,
+          "acceptedReadingCount": 444922,
+          "measuredCellCount": 444922,
+          "runLabels": 26,
+          "runDetails": 26,
+          "gapTiles": 14,
+          "statisticsState": "current",
+          "statisticsZones": 6,
+          "galleryState": "current",
+          "galleryGroups": 3,
+          "galleryItems": 5,
+          "has3dComment": false
+        }
+      ]
+    },
+    {
+      "orgId": 3,
+      "assetId": 8,
+      "assetName": "DEMO-GUJ-PV-028",
+      "assetType": "pressure_vessel",
+      "assetSubtype": "vertical",
+      "showDirections": true,
+      "fittingsCount": 16,
+      "inspections": [
+        {
+          "inspectionId": 11,
+          "packagePath": "showcase/DEMO-GUJ-PV-028/packages/DEMO-GUJ-PV-028-insp11.vtwin",
+          "viewerPackagePath": "showcase/DEMO-GUJ-PV-028/viewer/DEMO-GUJ-PV-028-insp11.viewer.vtwin",
+          "packageBytes": 13629002,
+          "cellSizeMm": 50,
+          "acceptedReadingCount": 86044,
+          "measuredCellCount": 86044,
+          "runLabels": 14,
+          "runDetails": 14,
+          "gapTiles": 8,
+          "statisticsState": "current",
+          "statisticsZones": 3,
+          "galleryState": "current",
+          "galleryGroups": 2,
+          "galleryItems": 4,
+          "has3dComment": true
+        }
+      ]
+    },
+    {
+      "orgId": 4,
+      "assetId": 10,
+      "assetName": "DEMO-DIG-TK-006",
+      "assetType": "storage_tank",
+      "assetSubtype": "fixed_dome_roof",
+      "showDirections": false,
+      "fittingsCount": 11,
+      "inspections": [
+        {
+          "inspectionId": 13,
+          "packagePath": "showcase/DEMO-DIG-TK-006/packages/DEMO-DIG-TK-006-insp13.vtwin",
+          "viewerPackagePath": "showcase/DEMO-DIG-TK-006/viewer/DEMO-DIG-TK-006-insp13.viewer.vtwin",
+          "packageBytes": 10438328,
+          "cellSizeMm": 25,
+          "acceptedReadingCount": 94280,
+          "measuredCellCount": 94280,
+          "runLabels": 26,
+          "runDetails": 26,
+          "gapTiles": 5,
+          "statisticsState": "current",
+          "statisticsZones": 6,
+          "galleryState": "current",
+          "galleryGroups": 3,
+          "galleryItems": 5,
+          "has3dComment": false
+        },
+        {
+          "inspectionId": 14,
+          "packagePath": "showcase/DEMO-DIG-TK-006/packages/DEMO-DIG-TK-006-insp14.vtwin",
+          "viewerPackagePath": "showcase/DEMO-DIG-TK-006/viewer/DEMO-DIG-TK-006-insp14.viewer.vtwin",
+          "packageBytes": 11696251,
+          "cellSizeMm": 25,
+          "acceptedReadingCount": 142120,
+          "measuredCellCount": 142120,
+          "runLabels": 26,
+          "runDetails": 26,
+          "gapTiles": 5,
+          "statisticsState": "current",
+          "statisticsZones": 6,
+          "galleryState": "current",
+          "galleryGroups": 3,
+          "galleryItems": 5,
+          "has3dComment": false
+        }
+      ]
+    },
+    {
+      "orgId": 4,
+      "assetId": 11,
+      "assetName": "DEMO-DIG-PL-0150",
+      "assetType": "pipeline",
+      "assetSubtype": "routed_spool",
+      "showDirections": true,
+      "fittingsCount": 12,
+      "inspections": [
+        {
+          "inspectionId": 15,
+          "packagePath": "showcase/DEMO-DIG-PL-0150/packages/DEMO-DIG-PL-0150-insp15.vtwin",
+          "viewerPackagePath": "showcase/DEMO-DIG-PL-0150/viewer/DEMO-DIG-PL-0150-insp15.viewer.vtwin",
+          "packageBytes": 12696499,
+          "cellSizeMm": 25,
+          "acceptedReadingCount": 2324,
+          "measuredCellCount": 2324,
+          "runLabels": 24,
+          "runDetails": 24,
+          "gapTiles": 3,
+          "statisticsState": "current",
+          "statisticsZones": 7,
+          "galleryState": "current",
+          "galleryGroups": 2,
+          "galleryItems": 3,
+          "has3dComment": true
+        }
+      ]
+    }
+  ],
+  "referenceAssets": [
+    {
+      "orgId": 1,
+      "assetId": 3,
+      "assetName": "DEMO-PAN-BLR-WT",
+      "assetType": "boiler_unit",
+      "inspectionId": 4,
+      "mode": "modelless-vtwin",
+      "modelLessPackagePath": "reference/boiler-chimney/DEMO-PAN-BLR-WT/packages/DEMO-PAN-BLR-WT-insp4-data.vtwin"
+    },
+    {
+      "orgId": 2,
+      "assetId": 6,
+      "assetName": "DEMO-PAR-STK-120",
+      "assetType": "chimney",
+      "inspectionId": 8,
+      "mode": "legacy",
+      "modelLessPackagePath": null
+    },
+    {
+      "orgId": 3,
+      "assetId": 9,
+      "assetName": "DEMO-GUJ-BLR-FT",
+      "assetType": "boiler_unit",
+      "inspectionId": 12,
+      "mode": "modelless-vtwin",
+      "modelLessPackagePath": "reference/boiler-chimney/DEMO-GUJ-BLR-FT/packages/DEMO-GUJ-BLR-FT-insp12-data.vtwin"
+    },
+    {
+      "orgId": 4,
+      "assetId": 12,
+      "assetName": "DEMO-DIG-STK-030",
+      "assetType": "chimney",
+      "inspectionId": 16,
+      "mode": "off",
+      "modelLessPackagePath": null
+    }
+  ]
+}

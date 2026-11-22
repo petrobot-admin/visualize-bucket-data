@@ -1,0 +1,4 @@
+cml_id,location,nominal_mm,actual_mm,status
+CML-01,CDU Battery Limit,7.10,6.65,acceptable
+CML-02,Rack Expansion Loop,7.10,5.20,monitor
+CML-03,Tank Farm Inlet,7.10,4.35,repair_required

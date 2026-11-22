@@ -1,0 +1,4 @@
+tube_id,location,nominal_mm,actual_mm,status
+T-001,Front Wall Row 1,6.30,5.95,acceptable
+T-012,Front Wall Row 3,6.30,5.40,monitor
+T-024,Rear Wall Row 6,6.30,5.88,acceptable

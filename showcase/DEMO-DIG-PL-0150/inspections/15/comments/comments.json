@@ -1,0 +1,40 @@
+[
+  {
+    "file": "comment-15-1.jpg",
+    "sha256": "cf27177b6c62260d5e0eed0c6d1e5152bea07a2e886040adfa148bf2cfe73e02",
+    "text": "ACTION REQUIRED: Spool 1 06:00 BDC shows localized internal pitting below 4.5 mm MRT (4.35 mm min vs 7.1 mm nominal).",
+    "replyText": "Engineering work order raised for engineered composite wrap / spool replacement prior to restart.",
+    "camera": {
+      "position": {
+        "x": 5.31,
+        "y": 3.654,
+        "z": 5.12
+      },
+      "target": {
+        "x": 0.521,
+        "y": 0.881,
+        "z": 0.331
+      },
+      "up": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "fov": 45,
+      "zoom": 1
+    },
+    "viewer": {
+      "hiddenParts": [],
+      "thicknessRange": [
+        58,
+        92
+      ],
+      "paletteMode": "bands",
+      "opacity": 1,
+      "showSections": true,
+      "showCoverage": true,
+      "showGround": true,
+      "showAccessories": true
+    }
+  }
+]

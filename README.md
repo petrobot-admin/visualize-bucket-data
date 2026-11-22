@@ -1,20 +1,21 @@
-# Visualize runtime demo dataset
+# Visualize runtime demo dataset (v10)
 
 Deployment for all components: [deployment.md](deployment.md). Tests run locally; Gitea builds and deploys.
 
+Dataset **v10** contains the client-ready synthetic Visualize showcase aligned with **Visualize Studio 0.38.1**, **DataPush Twin Studio Import**, and **Visualize Portal**:
 
-Dataset v9 contains the client-ready synthetic Visualize showcase: 12 assets,
-16 inspections, published physical-v3 models, sparse physical-v2 inspection
-layers, derived statistics, reports, drawings, and web-optimized media.
+- **8 Twin Studio assets (12 inspections)** stored strictly as **`.vtwin`** exchange packages (`showcase/<ASSET>/packages/*.vtwin`) plus companion encrypted **`*.viewer.vtwin`** customer packages (`showcase/<ASSET>/viewer/*.viewer.vtwin`):
+  - **v4 3D models (`configVersion: 4`)**: floor fittings (`bottom_sump`, `heating_coil`, `drain`), piping fittings, surface-only fitting metadata, and `showDirections: false` coverage (`DEMO-DIG-TK-006`).
+  - **JIT thickness layers**: multi-resolution pyramid tiles (`pyramid.levels`), baked gap-fill rule 2 (`gaps.bin` / `gapsKey`), on-model `runLabels`, collapsible Runs panel `runDetails` (with `assetInfo`, travel direction, minimum probe/distance), and multi-band thickness contrast for the Viewer thickness range filter.
+  - **Published Studio Zone Statistics (`statistics/statistics.json`)**: `petrobot.zone.statistics` v1 computed directly by `@petrobot-admin/twin-engine` (bottom, annular, shell, and other zones, histograms, EVA GEV curves, remaining life, MRT, tank summary).
+  - **Published Studio Gallery (`gallery/gallery.json` + media/thumbs)**: `petrobot.gallery` v1 with named groups, group notes, flagged findings, item notes, images, and MP4 videos.
+- **4 Boiler & Chimney reference assets (4 inspections)** preserved under `reference/boiler-chimney/` as `configVersion: 3` (`physical-v3`) reference models for future Studio Boiler & Chimney templates:
+  - `DEMO-PAN-BLR-WT` (insp 4) & `DEMO-GUJ-BLR-FT` (insp 12): include **model-less `.vtwin` (`model: null`)** packages delivering Studio zone statistics and Studio gallery.
+  - `DEMO-PAR-STK-120` (insp 8): exercises `statistics_state='legacy'` & `gallery_state='legacy'` backward compatibility.
+  - `DEMO-DIG-STK-030` (insp 16): exercises `statistics_state='off'` & `gallery_state='off'`.
+- **Supporting artifacts**: multi-manhole `bottom.bjson` layouts (`@petrobot-admin/tank-viewer@1.3.0`), 3D screenshot comments (`comments/*.jpg` + `comments.json`), individual asset drawings + `drawing.zip`, PDF inspection reports, catalog `attachments/` (`ut_spot_readings.csv`), and the 24-entry `profile-pictures/catalog/v1` set.
 
-All asset identities, condition readings, findings, and recommendations are
-fabricated demonstration data. Public company identity and approximate facility
-context are retained only to make the sales workflow realistic.
-
-Large raw EVA readings, processing notebooks, and legacy GLB sources are not
-runtime inputs and are intentionally excluded. Their complete originals and the
-pre-v9 Git history are preserved in `visualize-bucket-data-legacy-20260803` and
-the verified local recovery bundle.
+All asset identities, condition readings, findings, and recommendations are fabricated demonstration data.
 
 Validate a checkout with:
 
@@ -22,7 +23,4 @@ Validate a checkout with:
 python3 scripts/validate_runtime_dataset.py --runtime
 ```
 
-CI consumers download the commit-pinned `ci/showcase-v9-fixture.tar.gz`
-artifact instead of negotiating a 570 MiB partial-clone pack with Gitea. The
-archive contains only the 14 MiB of manifests, derived EVA outputs, profile
-pictures, and compatibility fixtures used by the Dockerized quality suites.
+CI consumers download the commit-pinned `ci/showcase-v10-fixture.tar.gz` artifact for fast Dockerized quality suites.

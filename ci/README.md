@@ -1,10 +1,12 @@
-# Dataset v9 CI fixture
+# Dataset v10 CI fixture
 
-`showcase-v9-fixture.tar.gz` is a deterministic, commit-pinned subset of the
-runtime dataset for optional local checks. Gitea no longer downloads this fixture
-or runs application tests. Release validation defaults to the full sibling data
-checkout; a compact fixture run cannot replace full media/3D validation.
+`showcase-v10-fixture.tar.gz` is a deterministic, commit-pinned compact subset of
+Dataset v10 for optional local checks and lightweight CI verification. Release
+validation defaults to the full sibling `visualize-bucket-data` checkout with
+all `.vtwin` and `.viewer.vtwin` packages.
 
-The archive contains profile pictures, legacy tank compatibility media, asset
-and inspection summaries, model/layer manifests, and derived EVA statistics and
-plots. It intentionally excludes GLBs, layer tiles, raw readings, and videos.
+The archive contains `dataset_manifest.json`, `profile-pictures/catalog/v1/`,
+`showcase/provenance.json`, `showcase/v10-index.json`, drawings, multi-manhole
+BJSON runrenders, inspection reports, attachments, 3D comment thumbnails, and
+preserved boiler/chimney manifests and legacy EVA outputs. It intentionally
+excludes multi-megabyte `.vtwin` archives, GLBs, layer tiles, and videos.

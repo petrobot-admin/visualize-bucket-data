@@ -1,0 +1,40 @@
+[
+  {
+    "file": "comment-7-1.jpg",
+    "sha256": "cf27177b6c62260d5e0eed0c6d1e5152bea07a2e886040adfa148bf2cfe73e02",
+    "text": "Extrados scan on Elbow 1 and 06:00 Spool 2 run show mild flow-accelerated thinning within corrosion allowance.",
+    "replyText": "Added to corrosion monitoring watch list for 2027 inline pigging correlation.",
+    "camera": {
+      "position": {
+        "x": 17.656,
+        "y": 12.27,
+        "z": 19.785
+      },
+      "target": {
+        "x": 0.192,
+        "y": 2.159,
+        "z": 2.321
+      },
+      "up": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "fov": 45,
+      "zoom": 1
+    },
+    "viewer": {
+      "hiddenParts": [],
+      "thicknessRange": [
+        70,
+        100
+      ],
+      "paletteMode": "continuous",
+      "opacity": 1,
+      "showSections": true,
+      "showCoverage": true,
+      "showGround": true,
+      "showAccessories": true
+    }
+  }
+]

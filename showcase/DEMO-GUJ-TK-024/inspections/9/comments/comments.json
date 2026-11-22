@@ -1,0 +1,42 @@
+[
+  {
+    "file": "comment-9-1.jpg",
+    "sha256": "d78a0a379ee78da4c04d891c05f6cc6b49d415cce2c12b89df271ed8a1267174",
+    "text": "Bottom plate passes around serpentine heating coil confirmed intact with 50 mm grid resolution after 2019 floor replacement.",
+    "replyText": "Solid baseline coverage for 24-month corrosion-rate comparisons.",
+    "camera": {
+      "position": {
+        "x": 23.783,
+        "y": 20.997,
+        "z": 23.608
+      },
+      "target": {
+        "x": -0.195,
+        "y": 7.115,
+        "z": -0.37
+      },
+      "up": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "fov": 45,
+      "zoom": 1
+    },
+    "viewer": {
+      "hiddenParts": [
+        "roof"
+      ],
+      "thicknessRange": [
+        72,
+        100
+      ],
+      "paletteMode": "continuous",
+      "opacity": 1,
+      "showSections": true,
+      "showCoverage": true,
+      "showGround": true,
+      "showAccessories": true
+    }
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "file": "comment-1-1.jpg",
+    "sha256": "d78a0a379ee78da4c04d891c05f6cc6b49d415cce2c12b89df271ed8a1267174",
+    "text": "Course 1 localized pitting near 03:00 shell run R4 — monitor thickness trend on next turnaround.",
+    "replyText": "Confirmed against API 653 zone statistics; remaining life remains above 10 years.",
+    "camera": {
+      "position": {
+        "x": 86.83,
+        "y": 62.357,
+        "z": 86.83
+      },
+      "target": {
+        "x": 0,
+        "y": 12.087,
+        "z": 0
+      },
+      "up": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "fov": 45,
+      "zoom": 1
+    },
+    "viewer": {
+      "hiddenParts": [],
+      "thicknessRange": [
+        65,
+        100
+      ],
+      "paletteMode": "continuous",
+      "opacity": 1,
+      "showSections": true,
+      "showCoverage": true,
+      "showGround": true,
+      "showAccessories": true
+    }
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "file": "comment-11-1.jpg",
+    "sha256": "02b19cf368c4282323122dfcda3efa9adb122d6825ba3a625a9944c5e48a8c17",
+    "text": "Shell courses and torispherical heads show uniform wall retention with zero CUI indications along the skirt-to-head weld.",
+    "replyText": "API 510 interval maintained at 5 years; MT check of skirt weld retained on turnaround plan.",
+    "camera": {
+      "position": {
+        "x": 31.042,
+        "y": 31.222,
+        "z": 31.057
+      },
+      "target": {
+        "x": 0.079,
+        "y": 13.296,
+        "z": 0.094
+      },
+      "up": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "fov": 45,
+      "zoom": 1
+    },
+    "viewer": {
+      "hiddenParts": [],
+      "thicknessRange": [
+        72,
+        100
+      ],
+      "paletteMode": "continuous",
+      "opacity": 1,
+      "showSections": true,
+      "showCoverage": true,
+      "showGround": true,
+      "showAccessories": true
+    }
+  }
+]

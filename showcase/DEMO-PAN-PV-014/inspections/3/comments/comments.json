@@ -1,0 +1,40 @@
+[
+  {
+    "file": "comment-3-1.jpg",
+    "sha256": "02b19cf368c4282323122dfcda3efa9adb122d6825ba3a625a9944c5e48a8c17",
+    "text": "25 mm high-resolution scan along 06:00 bottom-dead-center saddle zone shows stable wall thickness.",
+    "replyText": "Verified saddle interface clearance and relief valve nozzle area.",
+    "camera": {
+      "position": {
+        "x": 14.25,
+        "y": 8.503,
+        "z": 14.605
+      },
+      "target": {
+        "x": 0,
+        "y": 0.253,
+        "z": 0.355
+      },
+      "up": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "fov": 45,
+      "zoom": 1
+    },
+    "viewer": {
+      "hiddenParts": [],
+      "thicknessRange": [
+        70,
+        100
+      ],
+      "paletteMode": "continuous",
+      "opacity": 1,
+      "showSections": true,
+      "showCoverage": true,
+      "showGround": true,
+      "showAccessories": true
+    }
+  }
+]

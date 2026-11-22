@@ -1,0 +1,42 @@
+[
+  {
+    "file": "comment-6-1.jpg",
+    "sha256": "d78a0a379ee78da4c04d891c05f6cc6b49d415cce2c12b89df271ed8a1267174",
+    "text": "Localized under-deposit pitting observed on SW bottom quadrant near internal sump pit; shell courses and aluminium IFR deck remain healthy.",
+    "replyText": "Logged for targeted internal spot UT during next turnaround.",
+    "camera": {
+      "position": {
+        "x": 53.295,
+        "y": 41.555,
+        "z": 53.295
+      },
+      "target": {
+        "x": 0,
+        "y": 10.7,
+        "z": 0
+      },
+      "up": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "fov": 45,
+      "zoom": 1
+    },
+    "viewer": {
+      "hiddenParts": [
+        "roof"
+      ],
+      "thicknessRange": [
+        62,
+        96
+      ],
+      "paletteMode": "bands",
+      "opacity": 1,
+      "showSections": true,
+      "showCoverage": true,
+      "showGround": true,
+      "showAccessories": true
+    }
+  }
+]
