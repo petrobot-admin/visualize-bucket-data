@@ -19,7 +19,7 @@ RUN test "$(grep -o '\"version\": 10' dataset_manifest.json)" \
     && ! find /dataset -type f -name '*.csv' ! -path '*/attachments/*' -print -quit | grep -q . \
     && test "$(find showcase -mindepth 1 -maxdepth 1 -type d | wc -l)" -eq 8 \
     && test "$(find reference/boiler-chimney -mindepth 1 -maxdepth 1 -type d | wc -l)" -eq 4 \
-    && test "$(find showcase -path '*/packages/*.vtwin' -type f | wc -l)" -eq 12 \
+    && test "$(find showcase -path '*/packages/*.vtwin' -type f | wc -l)" -eq 18 \
     && test "$(find showcase -path '*/viewer/*.viewer.vtwin' -type f | wc -l)" -eq 12 \
     && find reference/boiler-chimney -path '*/model/model.glb' -type f | grep -q .
 

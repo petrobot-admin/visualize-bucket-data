@@ -76,8 +76,8 @@ def main() -> int:
         raise SystemExit("Dataset manifest version must be 10")
 
     studio_vtwins = sorted((ROOT / "showcase").glob("*/packages/*.vtwin"))
-    if len(studio_vtwins) != 12:
-        raise SystemExit(f"Expected 12 Studio exchange .vtwin packages, found {len(studio_vtwins)}")
+    if len(studio_vtwins) != 18:
+        raise SystemExit(f"Expected 18 Studio exchange .vtwin packages, found {len(studio_vtwins)}")
     for pkg_path in studio_vtwins:
         validate_vtwin_exchange(pkg_path, expect_model=True)
 
