@@ -17,6 +17,15 @@ Dataset **v10** contains the client-ready synthetic Visualize showcase aligned w
 
 All asset identities, condition readings, findings, and recommendations are fabricated demonstration data.
 
+The DataPush packages and the reference layers have package version 2 (all tiles of a layer in one
+`tiles.twp`), the only version that DataPush and the portal read. The `*.viewer.vtwin` customer files
+still have version 1; the Viewer opens both. To bring older files up to date, run this in a checkout
+of `visualize-fr` (current files stay as they are):
+
+```sh
+node packages/twin-engine/scripts/convert-packages.ts <package.vtwin or layer folder> …
+```
+
 Validate a checkout with:
 
 ```sh

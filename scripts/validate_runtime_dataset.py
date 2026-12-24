@@ -17,13 +17,33 @@ IGNORED_ROOTS = {".git", ".ci-artifacts", ".ci-deps", ".release", ".v10-stage"}
 CI_FIXTURE = Path("ci/showcase-v10-fixture.tar.gz")
 
 
+def validate_tile_pack(layer: dict, size: int, path: Path) -> None:
+    """The tiles of a layer lie in one file, one after the other, without gaps."""
+    pack = layer.get("tilePack") or {}
+    if pack.get("version") != 1 or pack.get("bytes") != size:
+        raise SystemExit(f"Invalid tile pack in {path}")
+    blobs = []
+    for item in layer["thicknessLayers"]:
+        for row in item["packedTiles"]:
+            blobs += [(row[3], row[4]), (row[5], row[6])]
+        for level in (item.get("pyramid") or {}).get("levels", []):
+            blobs += [(row[2], row[3]) for row in level["packedTiles"]]
+    end = 0
+    for start, length in sorted(blobs):
+        if start != end:
+            raise SystemExit(f"Invalid tile list in {path}")
+        end += length
+    if end != size:
+        raise SystemExit(f"Invalid tile list in {path}")
+
+
 def validate_vtwin_exchange(path: Path, *, expect_model: bool) -> None:
     with zipfile.ZipFile(path, "r") as zf:
         names = {n for n in zf.namelist() if not n.endswith("/")}
         if "package.json" not in names:
             raise SystemExit(f"Missing package.json in {path}")
         pkg = json.loads(zf.read("package.json").decode("utf-8"))
-        if pkg.get("format") != "visualize-twin-package" or pkg.get("packageVersion") != 1:
+        if pkg.get("format") != "visualize-twin-package" or pkg.get("packageVersion") != 2:
             raise SystemExit(f"Invalid exchange package envelope in {path}")
         files = pkg.get("files") or {}
         actual = names - {"package.json"}
@@ -47,8 +67,10 @@ def validate_vtwin_exchange(path: Path, *, expect_model: bool) -> None:
             layers = layer.get("thicknessLayers") or []
             if not any(l.get("runLabels") for l in layers) or not any(l.get("runDetails") for l in layers):
                 raise SystemExit(f"Missing runLabels/runDetails in {path}")
-            if not any(t.get("resources", {}).get("gapsKey") for l in layers for t in l.get("tiles", [])):
-                raise SystemExit(f"Missing baked gap-fill gapsKey in {path}")
+            validate_tile_pack(layer, len(zf.read("inspection/layer/tiles.twp")), path)
+            # The last number of a tile says whether it has baked gap fill.
+            if not any(row[7] for l in layers for row in l["packedTiles"]):
+                raise SystemExit(f"Missing baked gap fill in {path}")
         else:
             if pkg.get("model") is not None:
                 raise SystemExit(f"Expected model: null in model-less package {path}")
@@ -94,6 +116,14 @@ def main() -> int:
     for mpath in modelless_vtwins:
         validate_vtwin_exchange(mpath, expect_model=False)
 
+    ref_layers = sorted((ROOT / "reference" / "boiler-chimney").glob("*/layers/*/manifest.json"))
+    if len(ref_layers) != 4:
+        raise SystemExit(f"Expected 4 reference layers, found {len(ref_layers)}")
+    for path in ref_layers:
+        validate_tile_pack(
+            json.loads(path.read_text(encoding="utf-8")), (path.parent / "tiles.twp").stat().st_size, path
+        )
+
     ref_models = sorted((ROOT / "reference" / "boiler-chimney").glob("*/model/manifest.json"))
     if len(ref_models) != 4:
         raise SystemExit(f"Expected 4 preserved boiler/chimney reference models, found {len(ref_models)}")
@@ -134,8 +164,8 @@ def main() -> int:
         ]
         if unsafe:
             raise SystemExit(f"Unsafe Gitea CI fixture member: {unsafe[0]}")
-        if len(fixture_files) != 689:
-            raise SystemExit(f"Expected 689 files in Gitea CI fixture, found {len(fixture_files)}")
+        if len(fixture_files) != 134:
+            raise SystemExit(f"Expected 134 files in Gitea CI fixture, found {len(fixture_files)}")
 
     print(
         f"Validated dataset 10: {len(studio_vtwins)} Studio .vtwin, "

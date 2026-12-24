@@ -32,8 +32,6 @@ def should_exclude(rel: Path) -> bool:
             return True
         if "visuals" in parts:
             return True
-        if "layers" in parts and parts[-1] == "strings.json":
-            return True
     return False
 
 
