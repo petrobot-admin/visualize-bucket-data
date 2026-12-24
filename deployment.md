@@ -20,3 +20,10 @@ Use Bash, Python 3.11+, Node and local Docker/Compose (WSL 2 on Windows).
 Keep the shared backend tooling checkout clean and publish its reviewed commit
 before dependent releases. Changes after validation require another local run.
 Result logs are in `.ci-artifacts/local-validation.log`.
+
+## Load the sample data on dev
+
+A merge only builds the sample data; it never changes dev. To replace everything on
+dev with it, open **Actions > Dataset quality and dev release > Run workflow** on
+`main` and type `RESET_visualize-dev`. This deletes the dev database and stored files
+and cannot be undone. Encryption keys, secrets and server settings stay as they are.
