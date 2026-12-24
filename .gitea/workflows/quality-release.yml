@@ -5,6 +5,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      confirm_reset:
+        description: "DELETES ALL DATA ON DEV and loads this sample data. Type RESET_visualize-dev to confirm. Leave empty to only build the sample data."
+        required: false
+        default: ""
 
 jobs:
   quality:
@@ -72,4 +77,11 @@ jobs:
           PETROBOT_PUBLISH_KIND: dataset
           PETROBOT_IMAGE_OWNER: ${{ vars.GH_DOCKER_REG_USERNAME }}
           GHCR_TOKEN: ${{ secrets.GH_DOCKER_REG_TOKEN }}
-        run: bash .gitea/release.sh
+          # Only a manual run can fill this; a push always leaves it empty.
+          PETROBOT_CONFIRM_DEV_RESET: ${{ gitea.event_name == 'workflow_dispatch' && gitea.event.inputs.confirm_reset || '' }}
+        run: |
+          case "$PETROBOT_CONFIRM_DEV_RESET" in
+            ''|RESET_visualize-dev) ;;
+            *) echo 'Wrong confirmation text. Type RESET_visualize-dev exactly, or leave it empty.' >&2; exit 1 ;;
+          esac
+          bash .gitea/release.sh
